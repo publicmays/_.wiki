@@ -103,3 +103,23 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 
 ### > "To make money by increasing net profit, while simultaneously increasing return on investment, and simultaneously increasing cash flow"
 
+<br><br><br>
+### General Notes
+***
+* The entire bottleneck concept is not geared to decrease operating expense, it's focused on increasing throughput
+
+* We have switched the scale of importance
+* In the past it used to be
+
+1. Cost
+1. Throughput
+1. Inventory
+
+* New scale
+1. Throughput
+1. Inventory (impact on throughput)
+1. Operating Expenses
+
+* Throughput and inventory had changed a significant amount while operating expenses went down by less than two percent
+* Changing measurements' scale of importance, moving from one world into another is a culture change
+
