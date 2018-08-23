@@ -1,3 +1,5 @@
+Arora, Pankaj et al. To The Cloud. Mcgraw-Hill, 2012.
+
 ### Measure Success
 * Quantify the cloud's contribution to cost savings than its direct contribution to revenues
 #### Financial Impact
