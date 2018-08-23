@@ -93,3 +93,13 @@ Eliyahu M. Goldratt and Jeff Cox
 
 ### Chapter 6
 ***
+> "you come up with $10 million net profit...Offhand, that sounds like a lot of money...But how much did you start with?"...How much did it take to make that $10 million?"
+
+> "you need a relative measurement, too...return on investment...some comparison of the money made relative to the money invested...it is possible for a company to show net profit and a good ROI and still go bankrupt"
+
+> "cash flow as a third measurement...suppose you've got enough cash coming in every month to meet expenses for a year...If you got enough of it, then cash flow doesn't matter...It's a measurement of survival: stay above the line and you're okay; go below and you're dead"
+
+> "If I were [CEO] sitting high atop my company's corporate tower...I wouldn't want to see one measurement increase while the other two were ignored. I would want to see increases in net profit and return on investment and cash flow---all three of them. And I would want to see all three of them increase all the time."
+
+### > "To make money by increasing net profit, while simultaneously increasing return on investment, and simultaneously increasing cash flow"
+
