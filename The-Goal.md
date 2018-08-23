@@ -129,4 +129,5 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 
 * What determines the strength of a chain?
   * The weakest link
-* If you want to improve the strength of the chain, you must identify the bottlneck
+* If you want to improve the strength of the chain, you must identify the bottleneck
+* An hour lost on the bottleneck is an hour lost for the entire plant
