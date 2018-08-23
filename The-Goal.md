@@ -59,3 +59,18 @@ Eliyahu M. Goldratt and Jeff Cox
 
 ### Chapter 4
 ***
+> "Then you really didn't increase productivity"<br>
+"Was your plant able to ship even one more product per day as a result of what happened in the department where you installed the robots?" <br>
+"Did you fire anybody?" <br>
+"But the robots themselves didn't reduce your plant's people expense" <br>
+"Then tell me, did your inventories go down?" <br>
+
+### Productivity
+> "When you are productive you are accomplishing something in terms of your goal" <br><br>
+"productivity is the act of bringing a company closer to its goal. Every action that brings a company closer to its goal is productive. Every action that does not bring a company closer to its goal is not productive."
+
+> "You cannot understand the meaning of productivity unless you know what the goal is."
+
+<br><br><br>
+
+### Chapter 5
