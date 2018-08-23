@@ -1,4 +1,4 @@
-Eliyahu M. Goldratt and Jeff Cox
+Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 
 ### Chapter 1
 ***
