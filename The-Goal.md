@@ -74,3 +74,22 @@ Eliyahu M. Goldratt and Jeff Cox
 <br><br><br>
 
 ### Chapter 5
+***
+> "What else do we do? We employ people...I personally am glad it provides jobs...But supplying jobs to people surely isn't why the plant exists. After all, how many people have we laid off so far?"
+
+> "What about quality?...If you don't manufacture a quality product all you've got at the end is a bunch of expensive mistakes. You have to meet the customer's requirements with a quality product...Why isn't the plant's future secure? And if quality were truly the goal, then how come a company like Rolls Royce very nearly went bankrupt?"
+
+> "If low-cost production is essential, then efficiency would seem to be the answer...producing a quality product efficiently...how come Volkswagen isn't still making bugs? That was a quality product that could be produced at low cost"
+
+>"We have to stay on the leading edge of technology...If we don't keep pace with technology, we're finished...If technology is the real goal of a manufacturing organization, then how come the most responsible positions aren't in research and development? How come R&D is always off to the side in every organization chart I've seen? And suppose we did have the latest of every kind of machine we could use--would it save us?"
+
+> "UniCo obviously doesn't run this plant just to fill a warehouse. The goal is sales. But if the goal is sales, why didn't Jonah accept market share as the goal? Market share is even more important as a goal than sales. If you have the highest market share, you've got the best sales in your industry...'We're losing money, but we're going to make it up in volume'. A company will sometimes sell at a loss or at a small amount over cost...just to unload inventories. You can have a big share of the market, but if you're not making money, who cares?"
+
+> "The goal of a manufacturing organization is to make money...investors gave him more money so they could make a bundle...more"
+
+### > "cost-effective purchasing, employing good people, high technology, producing products, producing quality products, selling quality products, capturing market share...communication and customer satisfaction. <br><br>All of those are essential to running the business successfully...They enable the company to make money. But they are not the goals themselves; they're just the means of achieving the goal."
+
+<br><br><br>
+
+### Chapter 6
+***
