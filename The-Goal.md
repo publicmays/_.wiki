@@ -138,7 +138,8 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 * They raise a hypothesis: a speculation of a plausible cause for the existence of that fact
 * One key relationship: 
 
-###IF . . . THEN
+### IF . . . THEN
+
 * They derive the unavoidable results logically from their hypothesis. They say: IF the hypothesis is right THEN logically another fact must also exist
 * With these logical derivations they open up a whole spectrum of other effects
 * as more and more predictions are verified, it becomes more obvious that the underlying hypothesis is correct
