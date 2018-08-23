@@ -23,3 +23,24 @@ Eliyahu M. Goldratt and Jeff Cox
 * beware of subjective treatment
 
 <br><br><br>
+
+### Chapter 2
+***
+* wife has become dependent on husband for social aspect and happiness
+* elevated a good thing to a God thing
+* work life 
+* location is at a plant, when you're not at headquarters - career suicide.
+
+> "Do you know what our efficiencies would look like if we ran the plant like that everyday?...We can't just dedicate the entire plant to one order at a time. The economics of scale would disappear."
+
+* Crisis stem from chaotic processes already
+
+> "Every 6 months it seems like some group from corporate is coming out with some new program that's the latest panacea to all our problems."
+
+> "I've got the machines. I've got the people. I've got all the materials I need...What the hell is it? It's the damn competition. That's what's killing us...beating us on quality and product design...now they're beating us on price and deliveries."
+* processes and quality
+
+<br><br><br>
+
+### Chapter 3
+***
