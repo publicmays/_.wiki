@@ -1,0 +1,1 @@
+Eliyahu M. Goldratt and Jeff Cox
