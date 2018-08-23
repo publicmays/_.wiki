@@ -154,3 +154,15 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 * The more inventory we allow before the bottleneck, the more time is available for upstream resources to catch up and so on, on average, they need less spare capacity
 * The new orders have changed the balance
 * We took more orders, which by themselves didn't turn any resource into a new bottleneck, but they reduced the amount of spare capacity on the non-bottlenecks, and we didn't compensate with increased inventory in front of the bottleneck
+
+* Solution: release material earlier in advance
+
+<br><br><br>
+
+### 5 Focusing Steps
+***
+1. IDENTIFY the system's constraint
+1. Decide how to EXPLOIT the system's constraint
+1. SUBORDINATE everything else to the above decisions
+1. ELEVATE the system's constraint
+1. If in the previous steps a constraint has been broken Go back to step 1, but do not allow inertia to cause a system constraint
