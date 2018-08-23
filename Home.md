@@ -1,4 +1,4 @@
-[The Goal](The Goal)
+[The Goal](The-Goal)
 [1](1)
 [2](2)
 [3](3)
