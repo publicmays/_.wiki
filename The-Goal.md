@@ -151,3 +151,6 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 * The _fact_ that we have bottlenecks and non-bottlenecks is not because we designed the plant very poorly. It's a must.
 * If the upstream resources don't have spare capacity, we won't be able to utilize even one single resource to the maximum; starvation will preclude it
 
+* The more inventory we allow before the bottleneck, the more time is available for upstream resources to catch up and so on, on average, they need less spare capacity
+* The new orders have changed the balance
+* We took more orders, which by themselves didn't turn any resource into a new bottleneck, but they reduced the amount of spare capacity on the non-bottlenecks, and we didn't compensate with increased inventory in front of the bottleneck
