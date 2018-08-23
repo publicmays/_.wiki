@@ -169,5 +169,19 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 
 
 <br><br><br>
+
+#### Unity
+***
 * If any organization was built for a purpose and any organization is composed of more than one person, then we must conclude that the purpose of the organization requires the synchronized efforts of more than one person
 * If we need synchronized efforts, then the contribution of any single person to the organization's purpose is strongly dependent on the performance of others
+
+### Management
+* We are asking the most fundamental things and at the same time we are asking for the world
+1. What to change?
+1. What to change to?
+1. How to cause the change?
+
+* If a manager doesn't know how to answer those 3 questions, is he or she entitled to be called a manager
+* Can you imagine what the meaning is to being able to hone in on the core problem even in a very complex environment?
+* To be able to construct and check solutions that really solve all the negative effects without creating new ones? And above all to cause such a major change smoothly without creating resistance but the opposite, enthusiasm?
+* That's exactly what we have done.
