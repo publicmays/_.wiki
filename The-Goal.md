@@ -123,3 +123,10 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 * Throughput and inventory had changed a significant amount while operating expenses went down by less than two percent
 * Changing measurements' scale of importance, moving from one world into another is a culture change
 
+* 28 rule
+  * 28% of variables are responsible for 80% of the result
+  * Pareto principle
+
+* What determines the strength of a chain?
+  * The weakest link
+* If you want to improve the strength of the chain, you must identify the bottlneck
