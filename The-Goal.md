@@ -166,3 +166,8 @@ Goldratt, EM, and J Cox. The Goal. North River Press, 1992.
 1. SUBORDINATE everything else to the above decisions
 1. ELEVATE the system's constraint
 1. If in the previous steps a constraint has been broken Go back to step 1, but do not allow inertia to cause a system constraint
+
+
+<br><br><br>
+* If any organization was built for a purpose and any organization is composed of more than one person, then we must conclude that the purpose of the organization requires the synchronized efforts of more than one person
+* If we need synchronized efforts, then the contribution of any single person to the organization's purpose is strongly dependent on the performance of others
