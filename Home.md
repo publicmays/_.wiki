@@ -1,2 +1,2 @@
-[The Goal](The-Goal)
-[Metrics](Metrics)
+* [The Goal](The-Goal)
+* [Metrics](Metrics)
