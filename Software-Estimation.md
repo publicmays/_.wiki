@@ -149,7 +149,19 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Be sure you understand whether you're presenting uncertainty in an estimate or uncertainty that affects your ability to meet a commitment
 * Don't present project outcomes to other project stakeholders that are only remotely possible
 * Consider graphic presentation of your estimate as an alternative to text presentation
+* Use an estimate presentation style that reinforces the message you want to communicate about your estimate's accuracy
+* Don't try to express a commitment as a range. A commitment needs to be specific
 
+### Chapter 23
+* Understand that executives are assertive by nature and by job description, and plan your estimation discussions accordingly
+* Be aware of external influences on the target. Communicate that you understand the business requirements and their importance
+* You can negotiate the commitment, but don't negotiate the estimate
+* Educate nontechnical stakeholders about effective software estimation practices
+* Treat estimation discussions as problem solving, not negotiation. Recognize that all project stakeholders are on the same side of the table. Everyone wins, or everyone loses
+* Attack the problem, not the people
+* Generate as many planning options as you can to support your organization's goals
+* As you foster an atmosphere of collaborative problem solving, don't make any commitments based on the off-the-cuff estimates
+* Resolve discussion deadlocks by returning to the question of, "What will be best for our organization?"
 
 
 ###### Fuzzy Logic
