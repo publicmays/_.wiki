@@ -69,3 +69,12 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Use simple standard deviation formula to compute meaningful aggregate Best Case and Worst Case estimates for estimates containing 10 tasks or fewer
 * Use complex standard deviation formula to compute meaningful aggregate Best Case and Worst Case estimates when you have about 10 tasks or more
 * Don't divide the range from best case to worst case by 6 to obtain standard deviations for individual task estimates. Choose a divisor based on the accuracy of your estimation ranges
+* Focus on making your Expected Case estimates accurate. If the individual estimates are accurate, aggregation will not create problems. If the individual estimates are not accurate, aggregation will be problematic until you find a way to make them accurate
+
+### Chapter 11
+* Estimate new projects by comparing them to similar past projects, preferably decomposing the estimate into at least five pieces
+* Do not address estimation uncertainty by biasing the estimate. Address uncertainty by expressing the estimate in uncertain terms
+
+### Chapter 12
+* Use fuzzy logic to estimate program size in lines of code
+*
