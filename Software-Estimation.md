@@ -92,7 +92,7 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Use an estimation software tool to sanity-check estimates created by manual methods. Larger projects should rely more heavily on commercial estimation software
 * Don't treat the output of a software estimation tool as a divine revelation. Sanity-check estimation tool outputs just as you would other estimates
 
-###Chapter 15
+### Chapter 15
 * Use multiple estimation techniques, and look for convergence or spread among the results
 * If different estimation techniques produce different results, try to find the factors that are making the results different. Continue reestimating until the different techniques produce results that converge to within about 5%
 * If multiple estimates agree and the business target disagrees, trust the estimates
@@ -106,6 +106,12 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * When you reestimate in response to a missed deadline, base the new estimate on the project's actual progress, not on the project's planned progress
 * Present your estimates in a way that allows you to tighten up your estimates as you move further into the project
 * Communicate your plan to reestimate to other project stakeholders _in advance_
+
+### Chapter 17
+* Develop a Standardized Estimation Procedure at the organizational level; use it at the project level
+* Coordinate your Standard Estimation Procedure with your SDLC
+* Review your projects' estimates and estimation process so that you can improve the accurac of your estimates and minimize the effort required to create them
+
 
 ###### Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
