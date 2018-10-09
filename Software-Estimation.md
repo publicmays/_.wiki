@@ -103,7 +103,9 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Reestimate
 * Change from less accurate to more accurate estimation approaches as you work your way through a project
 * When you are ready to hand out specific development task assignments, switch to bottom-up estimation
-* 
+* When you reestimate in response to a missed deadline, base the new estimate on the project's actual progress, not on the project's planned progress
+* Present your estimates in a way that allows you to tighten up your estimates as you move further into the project
+* Communicate your plan to reestimate to other project stakeholders _in advance_
 
 ###### Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
