@@ -46,4 +46,8 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Look for something you can count that is a meaningful measure of the scope of work in your environment
 * Collect historical data that allows you to compute an estimate from a count
 * Don't discount the power of simple, coarse estimation models such as average effort per defect, average effort per Web page, average effort per story, and average effort per use case
-* 
+* Avoid using expert judgment to tweak an estimate that has been derived through computation. Such "expert judgment" usually degrades the estimate's accuracy
+
+### Chapter 8
+* Use historical data as the basis for your productivity assumptions. Unlike mutual fund disclosures, your organization's past performance really is your best indicator of future performance
+* Use historical data to help avoid politically charged estimation discussions arising from assumptions like "My team is below average"
