@@ -30,3 +30,9 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Avoid having "control knobs" on your estimates. While control knobs might give you a feeling of better accuracy, they usually introduce subjectivity and degrade actual accuracy
 * Don't give off-the-cuff estimates (without preparation). Even a 15-minute estimate will be more accurate 
 * Match the number of significant digits in your estimate (its precision) to your estimate's accuracy
+
+### Chapter 5
+* Invest an appropriate amount of effort assessing the size of the software that will be built. The size of the software is the single most significant contributor to project effort and schedule
+* Don't assume that effort scales up linearly as project size does. Effort scales up exponentially
+* Use software estimation tools to compute the impact of diseconomies (an economic disadvantage) of scale
+* If you've completed previous projects that are about the same size as the project you're estimating--defined as being within a factor of 3 from the largest to smallest--you can safely use a ratio-based estimating approach, such as lines of code per staff month, to estimate your new project
