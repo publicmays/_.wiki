@@ -51,3 +51,8 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 ### Chapter 8
 * Use historical data as the basis for your productivity assumptions. Unlike mutual fund disclosures, your organization's past performance really is your best indicator of future performance
 * Use historical data to help avoid politically charged estimation discussions arising from assumptions like "My team is below average"
+* In collecting historical data to use for estimation, start small, be sure you understand what you're collecting, and collect the data consistently
+* Collect a project's historical data _as soon as possible_ after the end of the project
+* As a project is underway, collect historical data on a periodic basis so that you can build data-based profile of how your projects run
+* Use data from your current project (project data) to create highly accurate estimates for the remainder of the project
+* If you don't currently have historical data, being collecting it as soon as possible
