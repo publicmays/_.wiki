@@ -112,6 +112,16 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Coordinate your Standard Estimation Procedure with your SDLC
 * Review your projects' estimates and estimation process so that you can improve the accurac of your estimates and minimize the effort required to create them
 
+### Chapter 18
+* Use lines of code to estimate size, but remember both the general limitations of simple measures and the specific hazards of the LOC measure in
+* Count function points to obtain an accurate early-in-the-project size estimate
+* Use the Dutch Method of counting function points to attain a low-cost ballpark estimate early in the project
+* Use GUI elements to obtain a low-effort ballpark estimate in the wide part of the Cone of Uncertainty
+* With better estimation methods, the size estimate becomes the foundation of all other estimates. The size of the system you're building is the single largest cost driver. Use multiple size-estimation techniques to make your size estimate accurate
+
+### Chapter 19
+* Use software tools based on the science of estimation to most accurately compute effort estimates from your size estimates
+* Use industry-average effort graphs to obtain rough effort estimates in the wide part of the Cone of Uncertainty. For larger projects, remember that more powerful estimation techniques are easily cost-justified
 
 ###### Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
