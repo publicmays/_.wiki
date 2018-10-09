@@ -80,5 +80,5 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 *
 
 
-#Fuzzy Logic
+# Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
