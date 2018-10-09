@@ -24,3 +24,5 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Don't expect better estimation practices alone to provide more accurate estimates for chaotic projects. You can't accurately estimate an out-of-control process
 * To deal with unstable requirements, consider project control strategies instead of or in addition to estimation strategies
 * Include time in your estimates for stated requirements, implied requirements, and nonfunctional requirements--that is, _all_ requirements. Nothing can be built for free, and your estimates shouldn't imply that it can
+* Include all necessary software-development activities in your estimates, not just coding and testing
+* On projects that last longer than a few weeks, include allowances for overhead activities such as vacations, sick days, training days, and company meetings
