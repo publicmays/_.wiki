@@ -26,3 +26,7 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Include time in your estimates for stated requirements, implied requirements, and nonfunctional requirements--that is, _all_ requirements. Nothing can be built for free, and your estimates shouldn't imply that it can
 * Include all necessary software-development activities in your estimates, not just coding and testing
 * On projects that last longer than a few weeks, include allowances for overhead activities such as vacations, sick days, training days, and company meetings
+* Don't reduce developer estimates--they're probably too optimistic already
+* Avoid having "control knobs" on your estimates. While control knobs might give you a feeling of better accuracy, they usually introduce subjectivity and degrade actual accuracy
+* Don't give off-the-cuff estimates (without preparation). Even a 15-minute estimate will be more accurate 
+* Match the number of significant digits in your estimate (its precision) to your estimate's accuracy
