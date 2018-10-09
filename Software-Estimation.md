@@ -122,6 +122,19 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 ### Chapter 19
 * Use software tools based on the science of estimation to most accurately compute effort estimates from your size estimates
 * Use industry-average effort graphs to obtain rough effort estimates in the wide part of the Cone of Uncertainty. For larger projects, remember that more powerful estimation techniques are easily cost-justified
+* Use the International Software Benchmarking Standards Group (ISBSG) method to compute a rough estimate. Combine it with other methods, and look for convergence or spread among the different estimates
+* Not all estimation methods are equal. When looking for convergence or spread among estimates, give more weight to the techniques that tend to produce the most accurate results
+
+### Chapter 20
+* Use the Basic Schedule Equation to estimate schedule early in medium-to-large projects
+* Use the Informal Comparison to Past Projects formula to estimate schedule early in a small-to-large project
+* Use Jones' First-Order Estimation Practice to produce a low-accuracy (but very low-effort) schedule estimate early in a project
+* Do not shorten a schedule estimate without increasing the effort estimate
+* Do not shorten a nominal schedule more than 25%. In other words, keep your estimates out of the Impossible Zone
+* Reduce costs by lengthening the schedule and conducting the project with a smaller team
+* For medium-sized business-systems projects (35,000 to 100,000 lines of code) avoid increasing the team size beyond 7 people
+* Use schedule estimation to ensure your plans are plausible. Use detailed planning to produce the final schedule
+* Remove the results of overly generic estimation techniques from your data set before you look for convergence or spread among your estimates
 
 ###### Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
