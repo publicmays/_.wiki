@@ -42,3 +42,8 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * When choosing estimation techniques, consider what you want to estimate, the size of the project, the development stage, the project's development style, and what accuracy you need
 
 ### Chapter 7
+* _Count_ if all possible. _Compute_ when you can't count. Use _judgement_ alone only as a last resort
+* Look for something you can count that is a meaningful measure of the scope of work in your environment
+* Collect historical data that allows you to compute an estimate from a count
+* Don't discount the power of simple, coarse estimation models such as average effort per defect, average effort per Web page, average effort per story, and average effort per use case
+* 
