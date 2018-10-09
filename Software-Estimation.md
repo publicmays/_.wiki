@@ -62,3 +62,10 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Create both Best Case and Worst Case estimates to stimulate thinking about the full range of possible outcomes
 * Use an estimation checklist to improve your individual estimates. Develop and maintain your own personal checklist to improve your estimation accuracy
 * Compare actual performance to estimated performance so that you can improve your individual estimates over time
+
+### Chapter 10
+* Decompose large estimates into small pieces so that you can take advantage of the Law of Large Numbers: the errors on the high side and the errors on the low side cancel each other out to some degree
+* Use generic software-project work breakdown structure (WBS) to avoid omitting common activities
+* Use simple standard deviation formula to compute meaningful aggregate Best Case and Worst Case estimates for estimates containing 10 tasks or fewer
+* Use complex standard deviation formula to compute meaningful aggregate Best Case and Worst Case estimates when you have about 10 tasks or more
+* Don't divide the range from best case to worst case by 6 to obtain standard deviations for individual task estimates. Choose a divisor based on the accuracy of your estimation ranges
