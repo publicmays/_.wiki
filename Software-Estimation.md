@@ -76,5 +76,9 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Do not address estimation uncertainty by biasing the estimate. Address uncertainty by expressing the estimate in uncertain terms
 
 ### Chapter 12
-* Use fuzzy logic to estimate program size in lines of code
+* Use [fuzzy logic](#fuzzy-logic) to estimate program size in lines of code
 *
+
+
+#Fuzzy Logic
+* Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
