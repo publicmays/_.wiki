@@ -56,3 +56,9 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * As a project is underway, collect historical data on a periodic basis so that you can build data-based profile of how your projects run
 * Use data from your current project (project data) to create highly accurate estimates for the remainder of the project
 * If you don't currently have historical data, being collecting it as soon as possible
+
+### Chapter 9
+* To create the task-level estimates, have the people who will actually do the work create the estimates
+* Create both Best Case and Worst Case estimates to stimulate thinking about the full range of possible outcomes
+* Use an estimation checklist to improve your individual estimates. Develop and maintain your own personal checklist to improve your estimation accuracy
+* Compare actual performance to estimated performance so that you can improve your individual estimates over time
