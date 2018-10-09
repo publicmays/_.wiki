@@ -36,3 +36,9 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Don't assume that effort scales up linearly as project size does. Effort scales up exponentially
 * Use software estimation tools to compute the impact of diseconomies (an economic disadvantage) of scale
 * If you've completed previous projects that are about the same size as the project you're estimating--defined as being within a factor of 3 from the largest to smallest--you can safely use a ratio-based estimating approach, such as lines of code per staff month, to estimate your new project
+* Factor the kind of software you develop into your estimate. The kind of software you're developing is the second-most significant contributor to project effort and schedule
+
+### Chapter 6
+* When choosing estimation techniques, consider what you want to estimate, the size of the project, the development stage, the project's development style, and what accuracy you need
+
+### Chapter 7
