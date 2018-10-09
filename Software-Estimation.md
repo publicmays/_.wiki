@@ -84,8 +84,26 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Use proxy-based techniques to estimate test cases, defects, pages of user documentation, and other quantities that are difficult to estimate directly
 * Count whatever is easiest to count and provides the most accuracy in your environment, collect calibration data on that, and then use that data to create estimates that are well-suited to your environment
 
+### Chapter 13
+* Use group reviews to improve estimation accuracy
+* Use Wideband Delphi for early-in-the-project estimates, for unfamiliar systems, and when several diverse disciplines will be involved in the project itself
 
+### Chapter 14
+* Use an estimation software tool to sanity-check estimates created by manual methods. Larger projects should rely more heavily on commercial estimation software
+* Don't treat the output of a software estimation tool as a divine revelation. Sanity-check estimation tool outputs just as you would other estimates
 
+###Chapter 15
+* Use multiple estimation techniques, and look for convergence or spread among the results
+* If different estimation techniques produce different results, try to find the factors that are making the results different. Continue reestimating until the different techniques produce results that converge to within about 5%
+* If multiple estimates agree and the business target disagrees, trust the estimates
+
+### Chapter 16
+* Don't debate the output of an estimate. Take the output as a given. Change the output only by changing the inputs and recomputing
+* Focus on estimating size first. Then compute effort, schedule, cost, and features from the size estimate
+* Reestimate
+* Change from less accurate to more accurate estimation approaches as you work your way through a project
+* When you are ready to hand out specific development task assignments, switch to bottom-up estimation
+* 
 
 ###### Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
