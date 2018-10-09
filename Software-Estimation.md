@@ -136,5 +136,21 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Use schedule estimation to ensure your plans are plausible. Use detailed planning to produce the final schedule
 * Remove the results of overly generic estimation techniques from your data set before you look for convergence or spread among your estimates
 
+### Chapter 21
+* When allocating project effort across different activities, consider project size, project type, and the kinds of effort contained in the calibration data used to create your initial rolled-up estimate
+* Consider your project's size, type, and development approach in allocating schedule to different activities
+* Use industry-average data or your historical data to estimate the number of defects your project will produce
+* Use defect-removal-rate data to estimate the number of defects that your quality assurance practices will remove from your software before it is released
+* Use your project's total Risk Exposure (RE) as the starting point for buffer planning. Review the details of your project's specific risks to understand whether you ultimately plan for a buffer that's larger or smaller than the total RE
+* Planning and estimation are related, and planning is a much bigger topic than can be addressed in one chapter in a book that focuses on software estimation. Read the literature on planning
+
+### Chapter 22
+* Document and communicate the assumptions embedded in your estimate
+* Be sure you understand whether you're presenting uncertainty in an estimate or uncertainty that affects your ability to meet a commitment
+* Don't present project outcomes to other project stakeholders that are only remotely possible
+* Consider graphic presentation of your estimate as an alternative to text presentation
+
+
+
 ###### Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
