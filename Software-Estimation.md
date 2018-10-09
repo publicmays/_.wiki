@@ -77,8 +77,15 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 
 ### Chapter 12
 * Use [fuzzy logic](#fuzzy-logic) to estimate program size in lines of code
-*
+* Consider using standard components as a low effort-technique to estimate size in a project's early stages
+* Use story points to obtain an early estimate of an iterative project's effort and schedule that is based on data from the same project
+* Exercise caution when calculating estimates that use numeric ratings scales. Be sure that the numeric categories in the scale actually work like numbers, not like verbal categories such as small, medium, and large
+* Use t-shirt sizing to help nontechnical stakeholders rule features in or out while the project is in the wide part of the Cone of Uncertainty
+* Use proxy-based techniques to estimate test cases, defects, pages of user documentation, and other quantities that are difficult to estimate directly
+* Count whatever is easiest to count and provides the most accuracy in your environment, collect calibration data on that, and then use that data to create estimates that are well-suited to your environment
 
 
-# Fuzzy Logic
+
+
+###### Fuzzy Logic
 * Fuzzy logic includes 0 and 1 as extreme cases of truth (or "the state of matters" or "fact") but also includes the various states of truth in between so that, for example, the result of a comparison between two things could be not "tall" or "short" but ".38 of tallness."
