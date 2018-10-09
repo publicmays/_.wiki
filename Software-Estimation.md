@@ -18,3 +18,9 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 
 ### Chapter 4
 * Consider the effect of the Cone of Uncertainty on the accuracy of your estimate. Your estimate cannot have more accuracy than is possible at your project's current position within the Cone
+* Don't assume that the Cone of Uncertainty will narrow itself. You must force the Cone to narrow by removing sources of variability from your project
+* Account for the Cone of Uncertainty by using predefined uncertainty rangers in your estimates
+* Account for the Cone of Uncertainty by having one person create the "how much" part of the estimate and a different person create the "how uncertain" part of the estimate
+* Don't expect better estimation practices alone to provide more accurate estimates for chaotic projects. You can't accurately estimate an out-of-control process
+* To deal with unstable requirements, consider project control strategies instead of or in addition to estimation strategies
+* Include time in your estimates for stated requirements, implied requirements, and nonfunctional requirements--that is, _all_ requirements. Nothing can be built for free, and your estimates shouldn't imply that it can
