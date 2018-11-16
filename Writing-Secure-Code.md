@@ -73,3 +73,25 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 ###### ActiveX, COM, and DCOM
 * All ActiveX controls, marked as safe for scripting, are indeed safe
 * _SiteLock_ use investigated
+
+###### Crypto and Secret Management
+* No embedded secret data (EXE, DLL, registry, files, etc.)
+* Secret data is secured appropriately
+* Calls to _memset/ZeroMemory_ on private data are not optimized away. If they are, replace with _SecureZeroMemory_
+* No home-developed crypto code--use CryptoAPI or _System.Security.Cryptography_
+* Rnaomd number generation reviewed
+* Password generation is random
+* RC4 code does not reuse an encryption key
+* RC4-encrypted data has integrity checking
+* No weak crypto (128-bit vs. 40-bit)
+
+###### Managed Code
+* FXCop has no security complaints
+* No sensitive data in XML or configuration files
+* Classes are marked _final_, if appropriate
+* Inheritance demands on classes, if appropriate
+* All assemblies are strong-named
+* Assemblies use _RequireMinimum_ to define the must-have grant set
+* Assemblies use _RequestRefuse_ to reject specific permissions
+* Assemblies use _RequestOptional_ to outline optional permissions that may be required
+* Assemblies that allow partial trust are thoroughly reviewed and have a valid partial-trust scenario
