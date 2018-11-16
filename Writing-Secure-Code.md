@@ -18,3 +18,15 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * "End-of-life" plans in place for features that will eventually be deprecated
 * Security response process in place
 * Documentation reflects good security practice
+
+
+### Developer's Security Checklist
+* Code compiled with _-GS_ (if using Visual C++ .NET)
+* Debug builds compiled with _-RTC1_ (if using Visual C++ .NET)
+* Check all untrusted input is verified prior to being used or stored
+* All buffer management functions are safe from buffer over-runs
+* Review Strsafe.h for potential use in your code
+* Review the latest update of dangerous or outlawed functions
+* All DACLs well formed and "good" -- not _NULL_ or Everyone (Full Control)
+* No harde-coded 14-character password fields (should be at least PWLEN + 1 for _NULL_, _PWLEN_ is defined in LMCons.h, and is 256)
+* No references to any internal resources (server names, user names) in code
