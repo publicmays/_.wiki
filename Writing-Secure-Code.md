@@ -69,3 +69,7 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * _NULL_ context handles correctly handled
 * Access is determined by security callbacks
 * Implications of multiple RPC servers in a single process investigated
+
+###### ActiveX, COM, and DCOM
+* All ActiveX controls, marked as safe for scripting, are indeed safe
+* _SiteLock_ use investigated
