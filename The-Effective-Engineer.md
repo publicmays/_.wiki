@@ -47,3 +47,8 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * Dweck found that people adopt one of 2 mindsets, which in turn affects how they view effort and failure
 * People with a _fixed mindset_ believe that "human qualities are carved in stone" and that they're born with a predetermined amount of intelligence--either they're smart or they're not. Failure indicates they're not, so they stick with the things they do well--things that validate their intelligence. They tend to give up early and easily, which enables them to point to a lack of effort rather than a lack of ability as causing failure
 * Those with a _growth mindset_ believe that they can cultivate and grow their intelligence and skills through effort.
+
+#### Key Takeaways
+* **Own your story.** Focus on changes that are within your sphere of influence rather than wasting energy on blaming the parts that you can't control. View failures and challenges through a growth mindset, and see them as opportunities to learn
+* **Don't shortchange your learning rate.** Learning compounds like interest. The more you learn, the easier it is to apply prior insights and lessons to learn new things. Optimize for learning, particularly early in your career, and you'll be best prepared for the opportunities that come your way
+* **Find work environments that can sustain your growth.**
