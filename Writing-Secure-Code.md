@@ -103,4 +103,18 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * _LinkDemand_ thoroughly audited for correctness. Are link demands really required?
 * No stack trace provided to untrusted users
 * _SuppressUnmanagedCodeSecurityAttribute_ used with caution
-* Managed wrappers to unmaged code checked for correctness
+* Managed wrappers to unmanaged code checked for correctness
+
+### Tester's Security Checklist
+* List of attack points derived from threat model decomposition process
+* Comprehensive data mutation tests in place
+* Comprehensive SQL and XSS tests in place
+* Application tested with _Safe_DllSearchMode_ registry setting set to 2 on Windows XP or tested on the default install of Microsoft Windows .NET Server 2003
+* Competitor's vulnerabilities analyzed to determine whether the issues exist in this product
+* Past vulnerabilities in previous versions of product analyzed for root cause
+* If the application is not an administrative tool, test that it runs correctly when user has no administrative rights
+* If the application is an administrative tool, test that it fails gracefully and early if the user is not an admin
+* Application attack surface is as small as possible
+* Default install is as secure as possible
+* Tested all Safe-for-scripting ActiveX controls methods, properties, and events to verify that all such interfaces are indeed safe to call from script
+* Sample code tested for security issues
