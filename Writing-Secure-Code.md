@@ -48,3 +48,24 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Impersonation function return values checked
 * For every impersonation, there is a revert
 * Service code does not create windows and is not marked interactive
+
+###### Web and Database-Specific
+* No Web page issues output based on unfiltered output
+* No string concatenation for SQL statements
+* No connections to SQL server as sa
+* No ISAPI applications running in proces with IIS 5
+* Force a codepage in all Web pages
+* No use of _eval_ function with untrusted input in server pages
+* No reliance on _REFERER_ header
+* Any client-side access and validity checks are performed on the server also
+
+###### RPC (Remote Procedure Call)
+* IDL file(s) compiled with _/robust_
+* _[range]_ used if appropriate
+* RPC connections are authenticated
+* Use of packet privacy and integrity investigated
+* Strict context handles used
+* Context handles != access checks
+* _NULL_ context handles correctly handled
+* Access is determined by security callbacks
+* Implications of multiple RPC servers in a single process investigated
