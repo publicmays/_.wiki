@@ -6,7 +6,7 @@ Lau, Edmond. The Effective Engineer: How to Leverage Your Efforts in Software En
 
 ### Focus on High-Leverage Activities
 
-#### Use Leverage as Your Yardstick for Effectiveness
+##### Use Leverage as Your Yardstick for Effectiveness
 * Prioritizing these different activities is assessing their _leverage_
 * _Leverage_ is defined by a simple equation. It's the value, or impact, produced per time invested:
 
@@ -20,7 +20,7 @@ Leverage = Impact Produced / Time Invested
 * Effective engineers aren't hte ones trying to get more things done or working more hours
 * They're the ones who get things done efficiently--who focus their limited time on the tasks that produce the most value.
 
-#### Increase Your Leverage in Three Ways
+##### Increase Your Leverage in Three Ways
 * In his book _High Output Management_, Former Intel CEO Andrew Grover explains that by definition, your overall leverage--the amount of value that you produce per unit time--can only be increased in 3 ways:
 
 1. By reducing the time it takes to complete a certain activity
@@ -34,3 +34,8 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 
 * Your output as an engineer is measured in a variety of ways, including the numbers of products launched, bugs fixed, users acquired, and  engineers hired, along with ranking quality improved, revenue generated, and many other metrics. Your total output is the sum of the output of your individual activities. In a typical work day, these activities might include attending meetings, responding to emails, investigating bugs, refactoring old code, developing new features, reviewing changes, monitoring metrics, maintaining production systems, interviewing potential hires, and more.
 * However, spending your work day going through the motions of these different activities does not necessarily mean that you're producing value the entire time
+
+#### Key Takeaways
+* **Use leverage to measure your engineering effectiveness.** Focus on what generates the highest return on investment for your time spent
+* **Systematically increase the leverage of your time.** Find ways to get an activity done more quickly, to increase the impact of an activity, or to shift to activities with higher leverage
+* **Focus your effort on leverage points.** Time is your most limited asset. Identify the habits that produce disproportionately high impact for the time you invest
