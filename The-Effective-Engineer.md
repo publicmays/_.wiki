@@ -4,7 +4,7 @@ Lau, Edmond. The Effective Engineer: How to Leverage Your Efforts in Software En
 * An effective engineer, therefore, is defined by the rate at which he or she produces value per unit of time worked. This is exactly what leverage...captures
 
 
-### Focus on High-Leverage Activities
+## Focus on High-Leverage Activities
 
 ##### Use Leverage as Your Yardstick for Effectiveness
 * Prioritizing these different activities is assessing their _leverage_
@@ -39,3 +39,11 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * **Use leverage to measure your engineering effectiveness.** Focus on what generates the highest return on investment for your time spent
 * **Systematically increase the leverage of your time.** Find ways to get an activity done more quickly, to increase the impact of an activity, or to shift to activities with higher leverage
 * **Focus your effort on leverage points.** Time is your most limited asset. Identify the habits that produce disproportionately high impact for the time you invest
+
+
+## Optimize for Learning
+* How we view our own intelligence, character, and abilities profoundly affects how we lead our lives; it largely determines whether we remain stuck in our current situations or achieve what we value
+* That's what Stanford psychologist Carol Dweck concludes in her book _Mindset,_ written after 20 years of researching people's self-perceptions and beliefs. Dweck's findings are relevant to us engineers, because how we view our own effectiveness impacts how much effort we invest in improving it
+* Dweck found that people adopt one of 2 mindsets, which in turn affects how they view effort and failure
+* People with a _fixed mindset_ believe that "human qualities are carved in stone" and that they're born with a predetermined amount of intelligence--either they're smart or they're not. Failure indicates they're not, so they stick with the things they do well--things that validate their intelligence. They tend to give up early and easily, which enables them to point to a lack of effort rather than a lack of ability as causing failure
+* Those with a _growth mindset_ believe that they can cultivate and grow their intelligence and skills through effort.
