@@ -10,7 +10,11 @@ Lau, Edmond. The Effective Engineer: How to Leverage Your Efforts in Software En
 * Prioritizing these different activities is assessing their _leverage_
 * _Leverage_ is defined by a simple equation. It's the value, or impact, produced per time invested:
 
-![\Large Leverage =\frac{Impact Produced}{Time Invested}](https://latex.codecogs.com/svg.latex?x%3D%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D)
+```
+
+Leverage = Impact Produced / Time Invested
+
+```
 
 * Leverage is the return on investment (ROI) for the effect that was put in
 * Effective engineers aren't hte ones trying to get more things done or working more hours
