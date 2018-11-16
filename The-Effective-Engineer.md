@@ -32,3 +32,5 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 1. How can I increase the value produced by this activity
 1. Is there something else that I could spend my time on that would produce more value?
 
+* Your output as an engineer is measured in a variety of ways, including the numbers of products launched, bugs fixed, users acquired, and  engineers hired, along with ranking quality improved, revenue generated, and many other metrics. Your total output is the sum of the output of your individual activities. In a typical work day, these activities might include attending meetings, responding to emails, investigating bugs, refactoring old code, developing new features, reviewing changes, monitoring metrics, maintaining production systems, interviewing potential hires, and more.
+* However, spending your work day going through the motions of these different activities does not necessarily mean that you're producing value the entire time
