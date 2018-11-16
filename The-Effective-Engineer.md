@@ -19,3 +19,16 @@ Leverage = Impact Produced / Time Invested
 * Leverage is the return on investment (ROI) for the effect that was put in
 * Effective engineers aren't hte ones trying to get more things done or working more hours
 * They're the ones who get things done efficiently--who focus their limited time on the tasks that produce the most value.
+
+#### Increase Your Leverage in Three Ways
+* In his book _High Output Management_, Former Intel CEO Andrew Grover explains that by definition, your overall leverage--the amount of value that you produce per unit time--can only be increased in 3 ways:
+
+1. By reducing the time it takes to complete a certain activity
+1. By increasing the output of a particular activity
+1. By shifting to higher-leverage activities
+
+These 3 ways naturally translate into 3 questions we can ask ourselves about any activity we're working on:
+1. How can I complete this activity in a shorter amount of time?
+1. How can I increase the value produced by this activity
+1. Is there something else that I could spend my time on that would produce more value?
+
