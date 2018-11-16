@@ -95,3 +95,12 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * Assemblies use _RequestRefuse_ to reject specific permissions
 * Assemblies use _RequestOptional_ to outline optional permissions that may be required
 * Assemblies that allow partial trust are thoroughly reviewed and have a valid partial-trust scenario
+* Demand appropriate permissions
+* _Assert_ is followed by _RevertAssert_ to keep time of asserted permission small
+* Code that denies access based on a filename is carefully checked
+* _Assert_ trumps calls to _PermitOnly_ and _Deny_ further up the stack
+* Check code that attempts to operate otherwise
+* _LinkDemand_ thoroughly audited for correctness. Are link demands really required?
+* No stack trace provided to untrusted users
+* _SuppressUnmanagedCodeSecurityAttribute_ used with caution
+* Managed wrappers to unmaged code checked for correctness
