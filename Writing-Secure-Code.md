@@ -30,3 +30,21 @@ McConnell, Steve. Software Estimation: Demystifying the Black Art. Microsoft Pre
 * All DACLs well formed and "good" -- not _NULL_ or Everyone (Full Control)
 * No harde-coded 14-character password fields (should be at least PWLEN + 1 for _NULL_, _PWLEN_ is defined in LMCons.h, and is 256)
 * No references to any internal resources (server names, user names) in code
+* Security support provider calls not hard-coded to NTLM (use Negotiate)
+* Temporary file names are unpredictablee
+* Calls to _CreateProcess_[AsUser] do not have _NULL_ as first argument if you know the full path name to the .EXE
+* Unauthenticated connections cannot consume large resources
+* Error messages do not give too much info to an attacker
+* Highly privileged processes are scrutinized by more than one person--does the process require elevated privileges?
+* Security sensitive code is commented appropriately
+* No decisions made on the name of files
+* Check that file requests are not for devices (i.e., COM1, PRN, etc.)
+* No shared or writable PE segments
+* No user data written to HKLM in the registry
+* No user data written to c:\program files
+* No resources opened for _GENERIC_ALL_, when lesser permissions will suffice
+* Application allows binding to appropriate IP address, rather than 0 or _INADDR_ANY_
+* Exported APIs with byte count vs. word count documented
+* Impersonation function return values checked
+* For every impersonation, there is a revert
+* Service code does not create windows and is not marked interactive
