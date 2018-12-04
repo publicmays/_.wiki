@@ -71,6 +71,8 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * **Master the fundamentals of your craft.** Get comfortable and efficient with the development environment that you use on a daily basis. This will pay off dividends throughout your career.
 * **Take a holistic view of your iteration loop.** Don't ignore any organizational and team-related bottlenecks that may be within your circle of influence.
 
+## Measure What You Want to Improve
+
 #### Pick the Right Metric to Incentive the Behavior You want
 * It's crucial to remember that the _choice_ of which metric to measure dramatically impacts and influences the type of work that we do. The right metric functions as a North Star, aligning team efforts toward a common goal; the wrong metric leads to efforts that might be ineffective or even counterproductive.
 * Tracking different metrics can affect team behavior
