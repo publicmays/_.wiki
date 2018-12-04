@@ -113,3 +113,9 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * **Instrument your system.** The higher your system's complexity, the more you need instrumentation to ensure that you're not flying blind. The easier it is to instrument more metrics, the more often you'll do it.
 * **Know your numbers.** Memorize or have easy access to numbers that can benchmark your progress or help with back-of-the-envelop calculations.
 * **Prioritize data integrity.** Having bad data is worse than having no data, because you'll make the wrong decisions thinking that you're right.
+
+## Improve your Project Estimation Skills
+
+* **Hourly productivity decreases with additional hours worked.** Over a century of research shows that long hours can actually decrease productivity. Employers in the 1890s achieved higher total output per worker when they experimented with 8-hour work days...Henry Ford instituted at 40-hour work week in 1922 because years of experiments showed him that it increased total worker output. The decrease in marginal productivity during overtime hours means that a team won't increase output by 25% by working 25% more hours. A 1980 study found that in situations "[w]here a work schedule of 60 or more hours per week is continued longer than about 2 months, the cumulative effect of decreased productivity will cause a delay in the completion data beyond that which could have been realized ... on a 40-hour week."
+
+* **You're probably more behind schedule than you think.**
