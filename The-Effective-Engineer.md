@@ -54,3 +54,12 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * **Find work environments that can sustain your growth.** Interview the people at the team or company you're considering. Find out what opportunities they provide for onboarding and mentoring, how transparent they are internally, how fast they move, what your prospective co-workers are like, and how much autonomy you'll have.
 * **Capitalize on opportunities at work to improve your technical skills.** Learn from your best co-workers. Study their code and their code reviews. Dive into any available educational material provided by your company, and look into classes or books that your workplace might be willing to subsidize.
 * **Locate learning opportunities outside of the workplace.** Challenge yourself to become better by just 1% a day. Not all of your learning will necessarily relate to engineering skills, but being a happier and better learner will help you become a more effective engineer in the long run.
+
+## Prioritize Regularly
+#### Key Takeaways
+* **Write down and review to-dos.** Spend your mental energy on prioritizing and processing your tasks rather than on trying to remember them. Treat your brain as a processor, not as a memory bank.
+* **Work on what directly leads to value.** Don't try to do everything. Regularly ask yourself if there's something higher-leverage that you could be doing.
+* **Work on the important and non-urgent.** Prioritize long-term investments that increase your effectiveness, even if they don't have a deadline.
+* **Reduce context switches.** Protect large blocks of time for your creative output, and limit the number of ongoing projects so that you don't spend your cognitive energy actively juggling tasks.
+* **Make if-then plans to combat procrastination.** Binding an intention to do something to a trigger significantly increases the likelihood that you'll get it done.
+* ** Make prioritization a habit.** Experiment to figure out a good workflow. Prioritize regularly, and it'll get easier to focus on and complete your highest-leverage activities.
