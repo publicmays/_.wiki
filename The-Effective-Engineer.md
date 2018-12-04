@@ -82,3 +82,7 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * **Average response times vs. 95th or 99th percentile response times.** Numerous studies by Google, Yahoo, Amazon, and Facebook show that the speed of the website matters. Focusing on the average response time leads to a very different set of priorities than focusing on the highest 95th or 99th percentile of response times. The average is the right metric to use if your goal is to reduce server costs by cutting down aggregate computation time. To decrease 95th or 99th percentile, however, you'll need to hunt down the worst-case behaviors in your system. In this case, it's important to focus on the slowest responses because they tend to reflect the experiences of your power users--users who have the most data and the most activity and who tend to be more computationally expensive to support.
 
 * **Bugs fixed vs. bugs outstanding.** A friend who used to work on Adobe quality assurance shared a story about how his team would reward developers for bugs fixed. This was a poor incentive.
+
+#### 13 Numbers that every Engineer ought to know
+| Access Type | Latency |
+| --- | --- |
