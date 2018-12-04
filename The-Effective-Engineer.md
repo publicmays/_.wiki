@@ -70,3 +70,9 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * **Optimize your debugging workflow.** Don't underestimate how much time gets spent validating that your code works. Invest enough time to shorten those workflows.
 * **Master the fundamentals of your craft.** Get comfortable and efficient with the development environment that you use on a daily basis. This will pay off dividends throughout your career.
 * **Take a holistic view of your iteration loop.** Don't ignore any organizational and team-related bottlenecks that may be within your circle of influence.
+
+#### Pick the Right Metric to Incentive the Behavior You want
+* It's crucial to remember that the _choice_ of which metric to measure dramatically impacts and influences the type of work that we do. The right metric functions as a North Star, aligning team efforts toward a common goal; the wrong metric leads to efforts that might be ineffective or even counterproductive.
+* Tracking different metrics can affect team behavior
+
+* **Hours worked per week vs. productivity per week.** During my first 5 years at startups, I've gone through a few crunch periods where engineering managers pushed for 70-hour work weeks in the holes of shipping a product faster. No once have I come out of the experience thinking that it was the right decision for the team. The marginal productivity of each additional work hour drops precipitously once you reach anywhere near this number. Average productivity per hour goes down, errors and bug rates increase, burnout and turnover -- with their own difficult-to-measure costs--intensify, and overtime is typically followed by an equal period of "undertime" as employees try to catch up with their lives.
