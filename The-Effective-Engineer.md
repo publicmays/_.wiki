@@ -126,4 +126,4 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 
 * **Communication overhead increases as the deadline looms.** A frenzy of activities often accompanies the days or weeks leading up to the launch date. The additional coordination requirements means that people have less time to devote to the remaining work
 
-* **The sprint toward the deadline incentivizes technical debt.** 
+* **The sprint toward the deadline incentivizes technical debt.** When a team works overtime to hit a deadline, it's almost unavoidable that they'll cut corners to hit milestones. After the project finishes, they're left with a pile of technical debt that they have to pay off. Maybe they'll make a note to revisit the hacks after the project is over, but they'll have to prioritize code cleanup against the next critical project that comes up.
