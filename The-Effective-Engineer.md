@@ -106,3 +106,10 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 
 * accessing 1MB worth of data from memory is 120x faster than accessing the same data form disk, and 40x faster than reading it over a 1 Gbps network
 * A cheap compression algorithm like Snappy that can compress data by, say, a factor of 2, can halve your network traffic while adding only 50% more latency.
+
+#### Key Takeaways
+* **Measure your progress.** It's hard to improve what you don't measure. How would you know what types of effort are well spent?
+* **Carefully choose your top-level metric.** Different metrics incentivize different behaviors. Figure out which behaviors you want.
+* **Instrument your system.** The higher your system's complexity, the more you need instrumentation to ensure that you're not flying blind. The easier it is to instrument more metrics, the more often you'll do it.
+* **Know your numbers.** Memorize or have easy access to numbers that can benchmark your progress or help with back-of-the-envelop calculations.
+* **Prioritize data integrity.** Having bad data is worse than having no data, because you'll make the wrong decisions thinking that you're right.
