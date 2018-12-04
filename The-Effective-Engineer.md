@@ -86,3 +86,21 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 #### 13 Numbers that every Engineer ought to know
 | Access Type | Latency |
 | --- | --- |
+| L1 cache reference | 0.5 ns | 
+| Branch mispredict | 5 ns | 
+| L2 cache reference | 7 ns | 
+| Mutex lock/unlock | 100 ns | 
+| Main memory reference | 100 ns |
+| Compress 1K bytes with Snappy | 10,000 ns = 10 μs |
+| Send 2K bytes over 1 Gbps network | 20,000 ns 20 μs | 
+| Read 1 MB sequentially from memory | 250,000 ns = 250 μs |
+| Round trip within same datacenter | 500,000 ns = 500 μs |
+| Disk seek | 10,000,000 ns = 10 ms |
+| Read 1 MB sequentially from network | 10,000,000 ns = 10 ms |
+| Read 1 MB sequentially from disk | 30,000,000 ns = 30 ms |
+| Send packet CA -> Netherlands -> CA | 150,000,000 ns = 150 ms |
+
+**Table 1: Common latency numbers**
+
+* accessing 1MB worth of data from memory is 120x faster than accessing the same data form disk, and 40x faster than reading it over a 1 Gbps network
+* A cheap compression algorithm like Snappy that can compress data by, say, a factor of 2, can halve your network traffic while adding only 50% more latency.
