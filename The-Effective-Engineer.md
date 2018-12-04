@@ -62,4 +62,11 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 * **Work on the important and non-urgent.** Prioritize long-term investments that increase your effectiveness, even if they don't have a deadline.
 * **Reduce context switches.** Protect large blocks of time for your creative output, and limit the number of ongoing projects so that you don't spend your cognitive energy actively juggling tasks.
 * **Make if-then plans to combat procrastination.** Binding an intention to do something to a trigger significantly increases the likelihood that you'll get it done.
-* ** Make prioritization a habit.** Experiment to figure out a good workflow. Prioritize regularly, and it'll get easier to focus on and complete your highest-leverage activities.
+* **Make prioritization a habit.** Experiment to figure out a good workflow. Prioritize regularly, and it'll get easier to focus on and complete your highest-leverage activities.
+
+#### Key Takeaways
+* **The faster you can iterate, the more you can learn.** Conversely, when you move too slowly trying to avoid mistakes, you lose opportunities.
+* **Invest in tooling.** Faster compile times, faster deployment cycles, and faster turnaround times for development all provide time-saving benefits that compound the more you use them.
+* **Optimize your debugging workflow.** Don't underestimate how much time gets spent validating that your code works. Invest enough time to shorten those workflows.
+* **Master the fundamentals of your craft.** Get comfortable and efficient with the development environment that you use on a daily basis. This will pay off dividends throughout your career.
+* **Take a holistic view of your iteration loop.** Don't ignore any organizational and team-related bottlenecks that may be within your circle of influence.
