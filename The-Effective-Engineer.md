@@ -17,7 +17,7 @@ Leverage = Impact Produced / Time Invested
 ```
 
 * Leverage is the return on investment (ROI) for the effect that was put in
-* Effective engineers aren't hte ones trying to get more things done or working more hours
+* Effective engineers aren't the ones trying to get more things done or working more hours
 * They're the ones who get things done efficiently--who focus their limited time on the tasks that produce the most value.
 
 ##### Increase Your Leverage in Three Ways
