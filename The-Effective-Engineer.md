@@ -116,6 +116,25 @@ These 3 ways naturally translate into 3 questions we can ask ourselves about any
 
 ## Improve your Project Estimation Skills
 
+#### Budget for the Unknown
+* Many software projects miss their deadlines for multiple reasons, and it's usually not due to a lack of hard work
+
+Unknown examples
+* Developing a unit testing harness for our new codebase, and writing our own mocking and asserting libraries for testing...they hadn't been included in the original estimates
+* Realizing that a set of style guidelines could improve long-term code quality
+* Getting interrupted by a few high-priority customer deals, each of which pulled a few engineers of the team
+* Firefighting scalability problems in the product...we needed to process more analytics data per day
+* Losing an early engineer to another company mid-project, necessitating a large amount of knowledge transfer and work redistribution
+* Resuming a new product development after 4 months, since the organization couldn't afford to postphone it further
+* Rewriting user interface components from scratch instead of using the third-party rendering libraries we had previously used
+* Migrating our Subversion repository to Git to improve our development speed
+
+* Compounded effects of each event wreaked havoc with our schedule
+
+_The Mythical Man-Month_, Frederick Brooks explains that my particular project experience actually reflects a general pattern in slipped software projects. "When one hears of disastrous schedule slippage in a project, he imagines that a series of major calamities must have befallen it. Usually, however, the disaster is due to termites, not tornadoes."
+
+* The first step in dealing with this is to separate estimated work time from calendar time. Deadlines often catch us by surprise because we conflate statements like "this project will take one month of engineering work to complete" with "this project will be completed in one calendar month." Our estimates more naturally revolve around the time required to complete work, but managers, customers, and marketers think in terms of delivery date. The problem is that a month of estimated work takes longer than one calendar month to complete.
+
 * **Hourly productivity decreases with additional hours worked.** Over a century of research shows that long hours can actually decrease productivity. Employers in the 1890s achieved higher total output per worker when they experimented with 8-hour work days...Henry Ford instituted at 40-hour work week in 1922 because years of experiments showed him that it increased total worker output. The decrease in marginal productivity during overtime hours means that a team won't increase output by 25% by working 25% more hours. A 1980 study found that in situations "[w]here a work schedule of 60 or more hours per week is continued longer than about 2 months, the cumulative effect of decreased productivity will cause a delay in the completion data beyond that which could have been realized ... on a 40-hour week."
 
 * **You're probably more behind schedule than you think.** The fact that your schedule has slipped means that the work in previous months was underestimated. This, in turn, likely means that the entire project was underestimated, including the remaining two months.
