@@ -146,3 +146,10 @@ _The Mythical Man-Month_, Frederick Brooks explains that my particular project e
 * **Communication overhead increases as the deadline looms.** A frenzy of activities often accompanies the days or weeks leading up to the launch date. The additional coordination requirements means that people have less time to devote to the remaining work
 
 * **The sprint toward the deadline incentivizes technical debt.** When a team works overtime to hit a deadline, it's almost unavoidable that they'll cut corners to hit milestones. After the project finishes, they're left with a pile of technical debt that they have to pay off. Maybe they'll make a note to revisit the hacks after the project is over, but they'll have to prioritize code cleanup against the next critical project that comes up.
+
+#### Key Takeaways
+* **Incorporate estimates into the project plan.** These estimates should be used as an input to decide whether delivering a set of features by a certain date is feasible. If it is not, they should lead a conversation about whether to change the feature set or the delivery date. Don't let a desired target dictate the estimates.
+* **Allow buffer room for the unknown in the schedule.** Take into account competing work obligations, holidays, illnesses, etc. The longer a project, the higher the probability that some of these will occur.
+* **Define measurable milestones.** Clear milestones can alert you as to whether you're on track or falling behind. Use them as opportunities to revise your estimates.
+* **Do the riskiest tasks first.** Reduce variance in your estimates and risk in your project by exploring the unknown early on. Don't give yourself the illusion of progress by focusing first on what's easy to do.
+* **Know the limits of overtime.** Many teams burn out because they start sprinting before they're even close to the finish line. Don't sprint just because you're behind and don't know what else to do. Work overtime only if you're confident that it will enable you to finish on time.
