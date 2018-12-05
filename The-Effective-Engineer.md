@@ -153,3 +153,16 @@ _The Mythical Man-Month_, Frederick Brooks explains that my particular project e
 * **Define measurable milestones.** Clear milestones can alert you as to whether you're on track or falling behind. Use them as opportunities to revise your estimates.
 * **Do the riskiest tasks first.** Reduce variance in your estimates and risk in your project by exploring the unknown early on. Don't give yourself the illusion of progress by focusing first on what's easy to do.
 * **Know the limits of overtime.** Many teams burn out because they start sprinting before they're even close to the finish line. Don't sprint just because you're behind and don't know what else to do. Work overtime only if you're confident that it will enable you to finish on time.
+
+##
+
+* Rather than blindly repaying technical debt wherever they find it, effective engineers spend their finite time repaying the debt with the highest leverage. These improvements generate the highest impact for your effort.
+
+Ex. Having a meeting with Engineering Excellence to target the work that should be done that sprint
+
+#### Key Takeaways
+* **Establish a culture of reviewing code.** Code reviews facilitate positive modeling of good coding practices. Find the right balance between code reviews and tooling to trade off code quality and development speed.
+* **Invest in good software abstractions to simplify difficult problems.** Good abstractions solve a hard problem once and for all, and significantly increase the productivity of those who use it. But if you try to build abstractions when you have incomplete information about use cases, you'll end up with something clunky and unusable.
+* **Scale code quality with automated testing.** A suite of unit and integration tests can help alleviate the fear of modifying what might otherwise be brittle code. Focus on ones that save the most time first.
+* **Manage your technical debt.** If you spend all your resources paying off interest on your debt, you won't have enough time left to work on new things. Focus on the debt that incurs the most interest.
+
