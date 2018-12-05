@@ -172,7 +172,7 @@ Ex. Having a meeting with Engineering Excellence to target the work that should 
 #### Key Takeaways
 * **Do the simple thing first.** Simpler systems are easier to understand, extend, and maintain.
 * **Fail fast to pinpoint the source of errors.** Make debugging easier by not masking your errors and by not deferring failures until later.
-* **Automate mechanics over decision-making. Aggressively automate manual tasks to save yourself time. At the same time, think twice before trying to automate decision-making, which tends to be hard to get correct.
+* **Automate mechanics over decision-making.** Aggressively automate manual tasks to save yourself time. At the same time, think twice before trying to automate decision-making, which tends to be hard to get correct.
 * **Aim for idempotence and reentrancy.** These properties make it easier for you to retry actions in the face of failure.
 * **Plan and practice failure modes.** Building confidence in your ability to recover lets you proceed more boldy.
 
@@ -197,5 +197,5 @@ Ex. Having a meeting with Engineering Excellence to target the work that should 
 * **Make hiring a priority.** Keep a high hiring bar and play and active role in growing your team.
 * **Invest in onboarding and mentoring.** The more quickly you can ramp up new team members, the more effective your team will be. The more effective your team, the more freedom you have to tackle different projects.
 * **Build shared ownership of code.** Increase your bus factor to be greater than one so that you're not a bottleneck for development. This will give you the flexibility to focus on other high leverage activities.
-* **Debrief and document collective wisdom. Reflect on projects with team members, learn what worked and what didn't work, and document and share the lessons so that valuable wisdom doesn't get lost.
+* **Debrief and document collective wisdom.** Reflect on projects with team members, learn what worked and what didn't work, and document and share the lessons so that valuable wisdom doesn't get lost.
 * **Create a great engineering culture.** This will help you be more productive, streamline decisions, and recruit other strong engineers. You build a great culture by fostering the same habits you need to effectively deliver impact.
