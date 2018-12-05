@@ -175,3 +175,19 @@ Ex. Having a meeting with Engineering Excellence to target the work that should 
 * **Automate mechanics over decision-making. Aggressively automate manual tasks to save yourself time. At the same time, think twice before trying to automate decision-making, which tends to be hard to get correct.
 * **Aim for idempotence and reentrancy.** These properties make it easier for you to retry actions in the face of failure.
 * **Plan and practice failure modes.** Building confidence in your ability to recover lets you proceed more boldy.
+
+## Invest in your team
+* Engineering culture consists of a set of values and habits shared by people on the team, and a great culture provides a number of benefits. Engineers feel empowered to get things done, which makes them happier and more productive. Happy and productive engineers in turn translate to a higher employee retention. The culture provides a shared context and a framework for making decisions, which helps teams and organizations adapt more quickly to problems they encounter. And because the best engineers look for a strong engineering culture, it becomes a useful tool for recruiting talent. Hiring those engineers further strengthens the culture and creates a positive feedback loop.
+
+* Based on my hundreds of interviews and conversations, I've found that great engineering cultures:
+
+1. Optimize for iteration speed.
+1. Push relentlessly towards automation.
+1. Build the right software abstractions.
+1. Focus on high code quality by using code reviews.
+1. Maintain a respectful work environment.
+1. Build a shared ownership of code.
+1. Invest in automated testing.
+1. Allot experimentation time, either through 20% time or hackathons.
+1. Foster a culture of learning and continuous improvement.
+1. Hire the best.
