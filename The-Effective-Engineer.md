@@ -154,7 +154,7 @@ _The Mythical Man-Month_, Frederick Brooks explains that my particular project e
 * **Do the riskiest tasks first.** Reduce variance in your estimates and risk in your project by exploring the unknown early on. Don't give yourself the illusion of progress by focusing first on what's easy to do.
 * **Know the limits of overtime.** Many teams burn out because they start sprinting before they're even close to the finish line. Don't sprint just because you're behind and don't know what else to do. Work overtime only if you're confident that it will enable you to finish on time.
 
-##
+## Technical Debt
 
 * Rather than blindly repaying technical debt wherever they find it, effective engineers spend their finite time repaying the debt with the highest leverage. These improvements generate the highest impact for your effort.
 
@@ -166,3 +166,12 @@ Ex. Having a meeting with Engineering Excellence to target the work that should 
 * **Scale code quality with automated testing.** A suite of unit and integration tests can help alleviate the fear of modifying what might otherwise be brittle code. Focus on ones that save the most time first.
 * **Manage your technical debt.** If you spend all your resources paying off interest on your debt, you won't have enough time left to work on new things. Focus on the debt that incurs the most interest.
 
+## Minimize Operational Burden
+* Minimizing our own operational burden means that we too, can invest our time in more meaningful ways of driving impact
+
+#### Key Takeaways
+* **Do the simple thing first.** Simpler systems are easier to understand, extend, and maintain.
+* **Fail fast to pinpoint the source of errors.** Make debugging easier by not masking your errors and by not deferring failures until later.
+* **Automate mechanics over decision-making. Aggressively automate manual tasks to save yourself time. At the same time, think twice before trying to automate decision-making, which tends to be hard to get correct.
+* **Aim for idempotence and reentrancy.** These properties make it easier for you to retry actions in the face of failure.
+* **Plan and practice failure modes.** Building confidence in your ability to recover lets you proceed more boldy.
