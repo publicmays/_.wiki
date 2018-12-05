@@ -196,6 +196,6 @@ Ex. Having a meeting with Engineering Excellence to target the work that should 
 * **Help the people around you be successful.** The high rungs of an engineering ladder are reserved for those who make their co-workers more effective. Moreover, the success of those around you will also carry you along.
 * **Make hiring a priority.** Keep a high hiring bar and play and active role in growing your team.
 * **Invest in onboarding and mentoring.** The more quickly you can ramp up new team members, the more effective your team will be. The more effective your team, the more freedom you have to tackle different projects.
-* **Build shared ownership of code.** INcrease your bus factor to be greater than one so that you're not a bottleneck for development. This will give you the flexibility to focus on other high leverage activities.
+* **Build shared ownership of code.** Increase your bus factor to be greater than one so that you're not a bottleneck for development. This will give you the flexibility to focus on other high leverage activities.
 * **Debrief and document collective wisdom. Reflect on projects with team members, learn what worked and what didn't work, and document and share the lessons so that valuable wisdom doesn't get lost.
 * **Create a great engineering culture.** This will help you be more productive, streamline decisions, and recruit other strong engineers. You build a great culture by fostering the same habits you need to effectively deliver impact.
