@@ -1,0 +1,1 @@
+![Delegate](https://github.com/katlew/The_Goal/blob/master/intro-async-parallel-dotnet4/delegate.png?raw=true)
