@@ -1,4 +1,4 @@
-* [Introduction to Async and Parallel Programming in .NET 4](Introduction to Async and Parallel Programming in .NET 4)
+* [Introduction to Async and Parallel Programming in .NET 4](Introduction-to-Async-and-Parallel-Programming-in-.NET-4)
 * [Metrics](Metrics)
 * [The Effective Engineer](The-Effective-Engineer)
 * [The Goal](The-Goal)
