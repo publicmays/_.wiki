@@ -5,4 +5,5 @@
 * [Software Estimation Checklist](Software-Estimation-Checklist)
 * [The Effective Engineer](The-Effective-Engineer)
 * [The Goal](The-Goal)
+* [Threat Modeling with the Microsoft Threat Modeling Tool](Threat-Modeling-with-the-Microsoft-Threat-Modeling-Tool)
 * [Writing Secure Code](Writing-Secure-Code)
