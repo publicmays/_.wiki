@@ -1,0 +1,1 @@
+> "Remember that shifting left (in your SDL cycle) will reduce cost when it comes to any future remediation efforts"
