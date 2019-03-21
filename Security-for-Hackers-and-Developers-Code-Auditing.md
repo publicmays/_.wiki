@@ -21,3 +21,6 @@
 ![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/16.jpg)
 ![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/17.jpg)
 ![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/18.jpg)
+
+## Auditing C++
+***
