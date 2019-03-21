@@ -24,3 +24,25 @@
 
 ## Auditing C++
 ***
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/19.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/20.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/21.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/22.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/23.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/24.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/25.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/26.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/27.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/28.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/29.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/30.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/31.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/32.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/33.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/34.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/35.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/36.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/37.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/38.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/39.jpg
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-code-auditing/40.jpg
