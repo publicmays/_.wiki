@@ -3,6 +3,7 @@
 * [Microsoft Azure Authentication Scenarios for Developers](Microsoft-Azure-Authentication-Scenarios-for-Developers)
 * [Security for Hackers and Developers Overview](Security-for-Hackers-and-Developers-Overview)
 * [Security for Hackers and Developers Code Auditing](Security-for-Hackers-and-Developers-Code-Auditing)
+* [Security for Hackers and Developers Fuzzing](Security-for-Hackers-and-Developers-Fuzzing)
 * [Software Estimation](Software-Estimation)
 * [Software Estimation Checklist](Software-Estimation-Checklist)
 * [The Effective Engineer](The-Effective-Engineer)
