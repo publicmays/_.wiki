@@ -4,6 +4,7 @@
 * [Security for Hackers and Developers Overview](Security-for-Hackers-and-Developers-Overview)
 * [Security for Hackers and Developers Code Auditing](Security-for-Hackers-and-Developers-Code-Auditing)
 * [Security for Hackers and Developers Fuzzing](Security-for-Hackers-and-Developers-Fuzzing)
+* [Security for Hackers and Developers Reverse Engineering](Security-for-Hackers-and-Developers-Reverse-Engineering)
 * [Software Estimation](Software-Estimation)
 * [Software Estimation Checklist](Software-Estimation-Checklist)
 * [The Effective Engineer](The-Effective-Engineer)
