@@ -48,3 +48,7 @@
 ![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-reverse-engineering/48.jpg)
 ![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-reverse-engineering/49.jpg)
 ![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-reverse-engineering/50.jpg)
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-reverse-engineering/51.jpg)
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-reverse-engineering/52.jpg)
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-reverse-engineering/53.jpg)
+![](https://github.com/katlew/The_Goal/blob/master/security-for-hackers-and-developers-reverse-engineering/54.jpg)
