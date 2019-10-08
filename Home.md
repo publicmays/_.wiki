@@ -6,6 +6,7 @@
 * [Security for Hackers and Developers Fuzzing](Security-for-Hackers-and-Developers-Fuzzing)
 * [Security for Hackers and Developers Reverse Engineering](Security-for-Hackers-and-Developers-Reverse-Engineering)
 * [Security for Hackers and Developers Exploit Development](Security-for-Hackers-and-Developers-Exploit-Development)
+* [Security for Hackers and Developers Malware Advanced Analysis Combating Exploit Kits](Security-for-Hackers-and-Developers-Malware-Advanced-Analysis-Combating-Exploit-Kits)
 * [Software Estimation](Software-Estimation)
 * [Software Estimation Checklist](Software-Estimation-Checklist)
 * [The Effective Engineer](The-Effective-Engineer)
