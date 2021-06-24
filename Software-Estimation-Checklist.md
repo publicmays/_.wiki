@@ -28,6 +28,8 @@
 * ***
 * PR
 * PR Feedback
+* Performance Impact
+* Memory Impact
 * Merge Conflicts
 * Deployment to PPE
 * Testing in PPE
@@ -35,6 +37,7 @@
 * Deployment to Production
 * Smoke Test in PROD
 * Update Steps to Runbook
+* Update Sequence Diagrams
 
 * If Needed: Postmortems
 
