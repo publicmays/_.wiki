@@ -6,6 +6,7 @@
 * Technical Design
 * Design Review
 * Design Feedback
+* Security Review
 ***
 * Data Preparation
 * > Do we need to backfill data or massage existing data. 
