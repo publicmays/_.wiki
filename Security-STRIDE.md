@@ -21,3 +21,17 @@ Mitigate:
 * Mutual Authentication (Certificate Based)
 * Consider Certificate Pinning
 
+### Tampering
+
+Example: Breaking into your phone, modify data in xbox.
+
+Framing questions:
+* Can somebody modify the data in transit?
+* Can an unauthorized user modify the data at rest?
+* Who can modify the binaries we deploy?
+
+Mitigate:
+* Using protocols that provide integrity protection (i.e. HTTPS)
+* For data-at-rest, use digital signatures or Authenticated Encryption (AE)
+* Digital signature on executables.
+* Transport Layer Security (TLS)
