@@ -35,3 +35,16 @@ Mitigate:
 * For data-at-rest, use digital signatures or Authenticated Encryption (AE)
 * Digital signature on executables.
 * Transport Layer Security (TLS)
+
+### Repudiation
+
+Example: When you sign to buy your house you have a notary to witness that you signed so you cannot claim that you don't need to pay off the house.
+
+Framing Questions: 
+* Can the user claim they did not commit an action on the server?
+
+Mitigate:
+* Application logging
+* Audit logs
+* Event logs
+* Monitoring
