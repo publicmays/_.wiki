@@ -48,3 +48,18 @@ Mitigate:
 * Audit logs
 * Event logs
 * Monitoring
+
+### Information Disclosure
+
+Example: When you send a postcard your address and other information on postcard is public.
+
+Framing Questions:
+* Can somebody else look at the data being transmitted?
+* Can unauthorized users access the data on disk (data at rest)?
+* Can unauthorized users infer valuable information from errors in the system?
+
+Mitigation:
+* Encryption in transit (i.e. HTTPS)
+* Encryption at rest
+* Security details must not be exposed in error messages
+* Transport Layer Security (TLS)
