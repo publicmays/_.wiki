@@ -63,3 +63,17 @@ Mitigation:
 * Encryption at rest
 * Security details must not be exposed in error messages
 * Transport Layer Security (TLS)
+
+### Denial of Service
+
+Example: Ducks crossing a highway
+
+Framing Questions:
+* Could somebody prevent this interaction from being established
+* Could service disruption occur by using / abusing the API
+
+Mitigation:
+* Azure DoS protection
+* Monitor service availability
+* Throttling
+
