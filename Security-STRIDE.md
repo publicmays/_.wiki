@@ -77,3 +77,16 @@ Mitigation:
 * Monitor service availability
 * Throttling
 
+### Elevation of Privileges
+
+Example: Dog standing on its toes to grab food on the dinner table.
+
+Framing Questions:
+* Can the user do more than they are supposed to?
+* What else dos your process have permission to do?
+
+Mitigation:
+* Run services with limited privileges
+* i.e. Network Service
+* Strong access control policies and procedures
+* Treat user input as hostile
