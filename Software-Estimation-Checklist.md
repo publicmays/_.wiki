@@ -14,6 +14,7 @@
 
 * Implementation
 * Debugging
+* Telemetry
 * Integration
 ***
 * Regression Tests
