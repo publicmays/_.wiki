@@ -6,6 +6,7 @@
 * Technical Design
 * Design Review
 * Design Feedback
+* Privacy Review
 * Security Review
 ***
 * Data Preparation
