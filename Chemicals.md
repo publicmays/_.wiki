@@ -1,9 +1,12 @@
 | Name | Known Allergy | FoundIn | Consequence | Resource |
 | --- | --- | --- | --- | --- |
 | Decamethylcyclopenta**siloxane** | No | Conditioner & Shampoo | Air Pollution | A |
+| Lead acetate | No | Hair Dye | Carcinogenity | A |
 | Para-Phenylenediamine (PPD) | Yes | Hair Dye | Eczema & Allergies | A |
 | Para-Toluenediamine (PTD) | Yes | Hair Dye | Eczema & Allergies | A |
 | Siloxane | No | Conditioner & Shampoo | Air Pollution | A |
+| Sodium Laureth Sulfate | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
+| Sodium Lauryl Sulfate | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
 
 # Additional Notes:
 
@@ -13,8 +16,13 @@
   * Banned in Germany, France, Sweden
 * Siloxane / Decamethylcyclopenta**siloxane**
   * 2018 Study Cooperative Institute for Research in Environmental Sciences and National Oceanic and Atmospheric Administration tracked concentrations of traffic related chemicals from siloxane and benzene
-  * Hits air, sunlight can trigger them to react with nitrogen ixodes and other compounds to form ozone and particulate matter
-
+  * Hits air, sunlight can trigger them to react with nitrogen oxides and other compounds to form ozone and particulate matter
+* Sodium Laureth Sulfate
+  * Contaminated with 1,4-dioxane
+  * Banned in European Union
+* Sodium Lauryl Sulfate
+  * Contaminated with 1,4-dioxane
+  * Banned in European Union
 
 # Resources 
 Resource A:
@@ -22,6 +30,8 @@ Resource A:
 
 # Recommendations
 
-1.
+1. Look for products that have no more than 3-5 ingredients
+1. You should be able to pronounce the ingredient names
+1. Don't wash your face more than once a day, don't wash your hair everyday
 
  
