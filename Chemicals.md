@@ -8,14 +8,12 @@
 # Additional Notes:
 
 * Para-Phenylenediamine (PPD)
- * Banned in Germany, France, Sweden
-
+  * Banned in Germany, France, Sweden
 * Para-Toluenediamine (PTD)
- * Banned in Germany, France, Sweden
-
+  * Banned in Germany, France, Sweden
 * Siloxane / Decamethylcyclopenta**siloxane**
- * 2018 Study Cooperative Institute for Research in Environmental Sciences and National Oceanic and Atmospheric Administration tracked concentrations of traffic related chemicals from siloxane and benzene
- * Hits air, sunlight can trigger them to react with nitrogen ixodes and other compounds to form ozone and particulate matter
+  * 2018 Study Cooperative Institute for Research in Environmental Sciences and National Oceanic and Atmospheric Administration tracked concentrations of traffic related chemicals from siloxane and benzene
+  * Hits air, sunlight can trigger them to react with nitrogen ixodes and other compounds to form ozone and particulate matter
 
 
 # Resources 
