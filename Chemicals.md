@@ -1,5 +1,9 @@
 | Name | Known Allergy | FoundIn | Consequence | Resource |
 | --- | --- | --- | --- | --- |
+| 4-diaminoanisole and 2 | Yes | Hair Dye | Cancer | A |
+| 4-diaminoanisole sulfate | Yes | Hair Dye | Cancer | A |
+| 4-methoxy-_m_-phenylenediamine sulfate 2 | Yes | Hair Dye | Cancer | A |
+| 4-methoxy-_m_-phenylenedia-mine 2 | Yes | Hair Dye | Cancer | A |
 | Decamethylcyclopenta**siloxane** | No | Conditioner & Shampoo | Air Pollution | A |
 | Lead acetate | No | Hair Dye | Carcinogenity | A |
 | Para-Phenylenediamine (PPD) | Yes | Hair Dye | Eczema & Allergies | A |
