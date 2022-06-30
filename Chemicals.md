@@ -5,12 +5,16 @@
 | 4-methoxy-_m_-phenylenediamine sulfate 2 | Yes | Hair Dye | Cancer | A |
 | 4-methoxy-_m_-phenylenediamine 2 | Yes | Hair Dye | Cancer | A |
 | Decamethylcyclopenta**siloxane** | No | Conditioner & Shampoo | Air Pollution | A |
+| Fragrance (Parfum) | Yes | Everything | Allergies | |
 | Lead acetate | No | Hair Dye | Carcinogenity | A |
+| Mineral Oil | Yes | Lotions | Allergies | |
 | Para-Phenylenediamine (PPD) | Yes | Hair Dye | Eczema & Allergies | A |
 | Para-Toluenediamine (PTD) | Yes | Hair Dye | Eczema & Allergies | A |
 | Siloxane | No | Conditioner & Shampoo | Air Pollution | A |
 | Sodium Laureth Sulfate | No | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
 | Sodium Lauryl Sulfate | No | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
+
+
 
 # Additional Notes:
 
