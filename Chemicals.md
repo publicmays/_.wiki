@@ -5,8 +5,8 @@
 | Para-Phenylenediamine (PPD) | Yes | Hair Dye | Eczema & Allergies | A |
 | Para-Toluenediamine (PTD) | Yes | Hair Dye | Eczema & Allergies | A |
 | Siloxane | No | Conditioner & Shampoo | Air Pollution | A |
-| Sodium Laureth Sulfate | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
-| Sodium Lauryl Sulfate | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
+| Sodium Laureth Sulfate | No | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
+| Sodium Lauryl Sulfate | No | Laundry detergent, Shampoo, Toothpaste | Allergies | A |
 
 # Additional Notes:
 
