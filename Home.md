@@ -2,6 +2,7 @@
 * [Introduction to Async and Parallel Programming in .NET 4](Introduction-to-Async-and-Parallel-Programming-in-.NET-4)
 * [Metrics](Metrics)
 * [Microsoft Azure Authentication Scenarios for Developers](Microsoft-Azure-Authentication-Scenarios-for-Developers)
+* [Pull Requests](Pull-Requests)
 * [Security for Hackers and Developers Overview](Security-for-Hackers-and-Developers-Overview)
 * [Security for Hackers and Developers Code Auditing](Security-for-Hackers-and-Developers-Code-Auditing)
 * [Security for Hackers and Developers Fuzzing](Security-for-Hackers-and-Developers-Fuzzing)
