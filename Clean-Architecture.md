@@ -162,9 +162,35 @@ The `EmployeeFacade` contains very little code. It is responsible for instantiat
 * This can be done by keeping most important method in the original `Employee` class and then using that class as a `Facade` for the lesser functions (Figure 7.5)
 
 ```mermaid
-
+classDiagram
+    class Employee {
+        - employeeData
+        + calculatePay()
+        + reportHours()
+        + save()
+    }
+    class HourReporter{
+        + reportHours()
+    }
+    class EmployeeSaver{
+        + saveEmployee()
+    }
+    Employee --|> HourReporter
+    Employee --|> EmployeeSaver
 ```
 
 ***
 
 **Figure 7.5** The most important method is kept in the original `Employee` class and used as a _Facade_ for the lesser functions
+
+* You might object to these solutions on the basis that every class would just contain one function
+* This is hardly the case
+* The num of functions required to calculate pay, generate a report, or save data is likely to be large in each case
+* Each of those classes would have _private_ methods in them
+* Each of the classes that contain such a family of methods is a scope
+* Outside of that scope, no one knows that the private methods of the family exist
+
+### Conclusion
+* The Single Responsibility Principle is about functions and classes--but it reappears in a different form at 2 more levels. 
+* At the level of components, it becomes the Common Closure Principle. 
+* At the architectural level it becomes the Axis of Change responsible for the creation of Architectural Boundaries.
