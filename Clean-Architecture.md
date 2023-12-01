@@ -91,3 +91,20 @@ The SRP says to _separate the code that different actors depend on_.
 * Merge puts both the CTO and COO at risk. It's not inconceivable that the CFO could be affected as well.
 
 The way to avoid this problem is to _separate code that supports different actors_.
+
+### Solutions
+
+* Different solutions, which all involve moving functions to different classes
+* Perhaps obvious way to solve the problem is to separate the data from the functions.
+* 3 classes share access to `EmployeeData`, which is a simple data structure with no methods (Figure 7.3).
+* Each class holds only the source code necessary for its particular function
+* 3 classes are not allowed to know about each other
+* Thus any accidental duplication is avoided
+
+```mermaid
+
+```
+
+***
+
+**Figure 7.3** The 3 classes do not know about each other
