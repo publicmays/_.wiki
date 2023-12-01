@@ -1,4 +1,7 @@
-# Clean Architecture: A Craftsman's Guide to Software Structure and Design by Robert C. Martin
+# Clean Architecture
+_A Craftsman's Guide to Software Structure and Design_
+
+> Robert C. Martin
 
 ## SRP: The Single Responsibility Principle
 
