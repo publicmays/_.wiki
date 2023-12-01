@@ -16,3 +16,35 @@ Key
 
 * What happens when you violate this principle? 
 ### Symptom 1: Accidental Duplication
+
+```mermaid
+classDiagram
+  class CFO {
+  }
+  class COO {
+  }
+  class CTO {
+  }
+
+  class Employee {
+    + calculatePay()
+    + reportHours()
+    + save()
+  }
+
+  CFO --|> Employee
+  COO --|> Employee
+  CTO --|> Employee
+```
+
+***
+
+**Figure 7.1** The `Employee` class
+
+The class violates the SRP because those 3 methods are responsible to 3 very different actors.
+
+* `calculatePay()` specified by accounting department, reports to CFO
+* `reportHours()` specified and used by human resources department, reports to COO
+* `save()` is specified by the database admins (DBAs), reports to CTO
+
+Consequence: Developers have coupled each of these actors to the others.
