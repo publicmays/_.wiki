@@ -1,4 +1,5 @@
 * [Chemicals](Chemicals)
+* [Clean Architecture](Clean-Architecture)
 * [Introduction to Async and Parallel Programming in .NET 4](Introduction-to-Async-and-Parallel-Programming-in-.NET-4)
 * [Metrics](Metrics)
 * [Microsoft Azure Authentication Scenarios for Developers](Microsoft-Azure-Authentication-Scenarios-for-Developers)
