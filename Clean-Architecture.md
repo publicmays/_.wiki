@@ -157,3 +157,14 @@ classDiagram
 **Figure 7.4** The `Facade` pattern
 
 The `EmployeeFacade` contains very little code. It is responsible for instantiating and delegating to the classes with functions.
+
+* Some developers prefer to keep the most important business rules closer to the data
+* This can be done by keeping most important method in the original `Employee` class and then using that class as a `Facade` for the lesser functions (Figure 7.5)
+
+```mermaid
+
+```
+
+***
+
+**Figure 7.5** The most important method is kept in the original `Employee` class and used as a _Facade_ for the lesser functions
