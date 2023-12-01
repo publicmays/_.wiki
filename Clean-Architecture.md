@@ -47,4 +47,19 @@ The class violates the SRP because those 3 methods are responsible to 3 very dif
 * `reportHours()` specified and used by human resources department, reports to COO
 * `save()` is specified by the database admins (DBAs), reports to CTO
 
-Consequence: Developers have coupled each of these actors to the others.
+**Consequence**
+* Developers have coupled each of these actors to the others
+* Causes the actions of CFO's team to affect something that the COO's team depends on.
+
+**Example**
+
+* calculating non-overtime hours share a common algorithm
+* Suppose developers who are careful and do not want to duplicate code, put that algorithm into a function named `regularHours()`
+
+```mermaid
+flowchart TD
+    A[calculatePay]-->B[regularHours]
+    C[reportHours]-->B[regularHours]
+```
+
+**Figure 7.2** Shared algorithm
