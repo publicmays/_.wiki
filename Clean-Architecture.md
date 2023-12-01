@@ -75,5 +75,19 @@ flowchart TD
 * Problem is discovered, COO is livid because the bad data has cost his/her budget millions of dollars
 * These problems occur because we put code that different actors depend on into close proximity.
 
-The SRP says to _separate the code that different actors depend on_
+The SRP says to _separate the code that different actors depend on_.
 
+### Symptom 2: Merges
+
+* Merges will be common in source files that contain many different methods. 
+* It is especially likely if those methods are responsible to different actors.
+
+**Example**
+* Suppose CTO's team of data admins (DBAs) decide there should be a simple schema change to the `Employee` table of the database. 
+* Suppose also that the COO's team of HR clerks decide that they need a change in the format of the hours report.
+* 2 diff developers, possibly from 2 diff teams, check out the `Employee` class and begin to make changes.
+* Their changes collide, this results in a merge
+* Merges are risky affairs, tools are effective, but no tool can deal with every merge case. In the end there is always risk.
+* Merge puts both the CTO and COO at risk. It's not inconceivable that the CFO could be affected as well.
+
+The way to avoid this problem is to _separate code that supports different actors_.
