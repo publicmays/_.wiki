@@ -124,4 +124,36 @@ classDiagram
 **Figure 7.3** The 3 classes do not know about each other
 
 * Con: developers now have 3 classes that they have to instantiate & track
-* A common solution to this dilemma is to use the _Facade_ pattern (Figure 7.4) 
+* A common solution to this dilemma is to use the _Facade_ pattern (Figure 7.4)
+
+```mermaid
+classDiagram
+    class EmployeeFacade {
+        + calculatePay()
+        + reportHours()
+        + save()
+    }
+    class EmployeeData{
+    }
+    class PayCalculator{
+        + calculatePay()
+    }
+    class HourReporter{
+        + reportHours()
+    }
+    class EmployeeSaver{
+        + saveEmployee()
+    }
+    EmployeeFacade --|> PayCalculator
+    EmployeeFacade --|> HourReporter
+    EmployeeFacade --|> EmployeeSaver
+    PayCalculator--|> EmployeeData
+    HourReporter--|> EmployeeData
+    EmployeeSaver--|> EmployeeData
+```
+
+***
+
+**Figure 7.4** The `Facade` pattern
+
+The `EmployeeFacade` contains very little code. It is responsible for instantiating and delegating to the classes with functions.
