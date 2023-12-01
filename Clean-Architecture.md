@@ -102,7 +102,21 @@ The way to avoid this problem is to _separate code that supports different actor
 * Thus any accidental duplication is avoided
 
 ```mermaid
-
+classDiagram
+    class EmployeeData{
+    }
+    class PayCalculator{
+        + calculatePay()
+    }
+    class HourReporter{
+        + reportHours()
+    }
+    class EmployeeSaver{
+        + saveEmployee()
+    }
+    PayCalculator--|>EmployeeData
+    HourReporter--|>EmployeeData
+    EmployeeSaver--|>EmployeeData
 ```
 
 ***
