@@ -202,3 +202,6 @@ classDiagram
 
 * Gather into components those classes that change for the same reasons and at the same times
 * Separate into different components those classes that change at different times for different reasons
+
+* Single Responsibility Principal restated for components
+* just as the SRP says that a _class_ should not contain multiple reasons to change, the Common Closure Principle (CCP) says that a _component_ should not have multiple reasons to change
