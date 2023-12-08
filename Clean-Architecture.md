@@ -194,3 +194,11 @@ classDiagram
 * The Single Responsibility Principle is about functions and classes--but it reappears in a different form at 2 more levels. 
 * At the level of components, it becomes the Common Closure Principle. 
 * At the architectural level it becomes the Axis of Change responsible for the creation of Architectural Boundaries.
+
+***
+
+
+## The Common Closure Principle
+
+* Gather into components those classes that change for the same reasons and at the same times
+* Separate into different components those classes that change at different times for different reasons
