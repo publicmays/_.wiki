@@ -202,10 +202,8 @@ classDiagram
 
 * Gather into components those classes that change for the same reasons and at the same times
 * Separate into different components those classes that change at different times for different reasons
-
 * Single Responsibility Principal restated for components
 * just as the SRP says that a _class_ should not contain multiple reasons to change, the Common Closure Principle (CCP) says that a _component_ should not have multiple reasons to change
-
 * For most applications, maintainability is more important than reusability
 * If the code in the application must change, you'd rather all the changes occur in one component, rather than being distributed across many components
 * If changes are confined to a single component, then we need to redeploy only the one changed component. Other components that don't depend on the changed component do not need to be revalidated or redeployed
