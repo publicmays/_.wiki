@@ -215,3 +215,10 @@ classDiagram
 * Closed must be strategic, design classes such that they are closed to the most common kinds of changes we expect or have experienced
 * CCP amplifies this lesson by gathering together into the same component those classes that are closed to the same type of changes
 * Thus, when a change in requirements comes along, that change has a good chance of being restricted to a minimal number of components
+
+### Similarity with SRP
+* CCP is the component form of SRP
+* SRP: separate methods into different classes if they change for different reasons
+* CCP: separate classes into different components if they change for different reasons
+
+_Gather together those things that change at the same times and for the same reasons. Separate those thing that change at different times or for different reasons_
