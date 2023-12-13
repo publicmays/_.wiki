@@ -210,3 +210,8 @@ classDiagram
 * CCP prompts us to gather all classes that are likely to change for the same reasons
 * If 2 classes are so tightly bound, either physically or conceptually, that they always change together, then they belong in the same component
 * This minimizes the workload related to releasing, revalidating, and redeploying the software
+* Closely associated with Open Closed Principle (OCP)
+* OCP states: classes should be closed for modification but open for extension.
+* Closed must be strategic, design classes such that they are closed to the most common kinds of changes we expect or have experienced
+* CCP amplifies this lesson by gathering together into the same component those classes that are closed to the same type of changes
+* Thus, when a change in requirements comes along, that change has a good chance of being restricted to a minimal number of components
