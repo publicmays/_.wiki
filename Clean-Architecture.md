@@ -222,3 +222,10 @@ classDiagram
 * CCP: separate classes into different components if they change for different reasons
 
 _Gather together those things that change at the same times and for the same reasons. Separate those thing that change at different times or for different reasons_
+
+## OCP: The Open-Closed Principle
+
+_A software artifact should be open for extension but closed for modification_
+
+* Behavior of a software artifact ought to be extendible without having to modify the artifact.
+* If simple extensions to the requirements force massive changes to the software, then the architects of that software system have engaged in a spectacular failure
