@@ -238,9 +238,22 @@ _A software artifact should be open for extension but closed for modification_
 * Some analysis procedure inspects the financial data and produces reportable data, which is then formatted appropriately by the two reporter processes.
 
 ```mermaid
-
+flowchart TD
+    A[financial data]-->B[financialAnalyzer]
+    B[financialAnalyzer]-->C[financial report data]
+    C[financial report data]-->D[web reporter]
+    C[financial report data]-->E[print reporter]
 ```
 
 ***
 
 **Figure 8.1** Applying the SRP
+
+* generating the report involves 2 separate responsibilities
+1. the calculation of the reported data
+1. the presentation of data into a web and print-friendly form
+
+* organize source code dependencies to ensure changes to one of those responsibilities do not cause changes in the other
+* new changes should ensure behavior can be extended without undo modification
+* partition processes into classes, and separate those classes into components as shown by Figure 8.2
+* Controller, Interactor, Database, Presenters, Views
