@@ -229,3 +229,18 @@ _A software artifact should be open for extension but closed for modification_
 
 * Behavior of a software artifact ought to be extendible without having to modify the artifact.
 * If simple extensions to the requirements force massive changes to the software, then the architects of that software system have engaged in a spectacular failure
+* Imagine a system that displays financial summary on a web page. Data is scrollable, negative numbers are rendered in red.
+* Now stakeholders ask for this same info to be turned into a report to be printed on black and white printer
+* report should be paginated, page headers, footers, column labels, negative numbers should be surrounded by parentheses.
+* A good software architecture would reduce the amt of changed code to the barest minimum. Ideally 0.
+* By separating the things that change for different reasons (the single responsibility principle), and then organizing the dependencies between those things properly (the dependency inversion principle).
+* By applying SRP, we come up with Figure 8.1
+* Some analysis procedure inspects the financial data and produces reportable data, which is then formatted appropriately by the two reporter processes.
+
+```mermaid
+
+```
+
+***
+
+**Figure 8.1** Applying the SRP
