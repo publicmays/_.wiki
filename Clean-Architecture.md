@@ -260,12 +260,11 @@ flowchart TD
 
 ```mermaid
 classDiagram
-namespace Controller {
-    class FinancialReportController
-    class FinancialReportPresenter {
-        <<interface>>
+    namespace Controller {
+        class FinancialReportController
+        class FinancialReportPresenter {
+            <<interface>>
+        }
     }
-}
-FinancialReportController --> FinancialReportPresenter 
-
+    FinancialReportController --> FinancialReportPresenter 
 ```
