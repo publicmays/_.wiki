@@ -257,3 +257,15 @@ flowchart TD
 * new changes should ensure behavior can be extended without undo modification
 * partition processes into classes, and separate those classes into components as shown by Figure 8.2
 * Controller, Interactor, Database, Presenters, Views
+
+```mermaid
+classDiagram
+namespace Controller {
+    class FinancialReportController
+    class FinancialReportPresenter {
+        <<interface>>
+    }
+}
+FinancialReportController --> FinancialReportPresenter 
+
+```
