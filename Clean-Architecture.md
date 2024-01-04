@@ -260,11 +260,38 @@ flowchart TD
 
 ```mermaid
 classDiagram
+    Controller --> Interactor
+    Database --|> Interactor
+    PDFView --|> PrintPresenter
+    WebView --|> ScreenPresenter
+    PrintPresenter --|> Controller
+    ScreenPresenter --|> Controller
+    class Controller {
+    }
+    class Interactor {
+    }
+    class ScreenPresenter {
+    }
+    class PrintPresenter {
+    }
+    class WebView {
+    } 
+    class PDFView {
+    } 
+    class Database {
+    }
+```
+
+```mermaid
+classDiagram
     namespace Controller {
-        class FinancialReportController
+        class FinancialReportController {
+
+        }
         class FinancialReportPresenter {
             <<interface>>
         }
     }
     FinancialReportController --> FinancialReportPresenter 
 ```
+
