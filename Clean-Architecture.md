@@ -294,3 +294,29 @@ classDiagram
     FinancialReportController --> FinancialReportPresenter 
 ```
 
+**Interactor**
+```mermaid
+classDiagram
+    class FinancialReportRequest {
+        <<DataStructures>>
+    }
+    class FinancialReportRequester {
+        <<interface>>
+    }
+    class FinancialReportResponse {
+        <<DataStructures>>
+    }
+    class FinancialReportGenerator {
+
+    }
+    class FinancialDataGateway {
+        <<interface>>
+    }
+    class FinancialEntities {
+    }
+    FinancialReportGenerator --> FinancialReportRequest
+    FinancialReportGenerator --|> FinancialReportRequester
+    FinancialReportGenerator --> FinancialReportResponse
+    FinancialReportGenerator --> FinancialDataGateway
+    FinancialReportGenerator --> FinancialEntities
+```
