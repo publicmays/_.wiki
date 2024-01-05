@@ -282,15 +282,14 @@ classDiagram
     }
 ```
 
+**Controller**
 ```mermaid
 classDiagram
-    namespace Controller {
-        class FinancialReportController {
+    class FinancialReportController {
 
-        }
-        class FinancialReportPresenter {
-            <<interface>>
-        }
+    }
+    class FinancialReportPresenter {
+        <<interface>>
     }
     FinancialReportController --> FinancialReportPresenter 
 ```
