@@ -320,3 +320,16 @@ classDiagram
     FinancialReportGenerator --> FinancialDataGateway
     FinancialReportGenerator --> FinancialEntities
 ```
+
+**Database**
+
+```mermaid
+classDiagram
+    class FinancialDataMapper {
+
+    }
+    class FinancialDatabase {
+
+    }
+    FinancialDataMapper --> FinancialDatabase
+```
