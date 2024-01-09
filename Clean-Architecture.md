@@ -333,3 +333,20 @@ classDiagram
     }
     FinancialDataMapper --> FinancialDatabase
 ```
+
+**ScreenPresenter**
+
+```mermaid
+classDiagram
+    class ScreenPresenter {
+
+    }
+    class ScreenViewModel {
+        <<DataStructures>>
+    }
+    class ScreenView {
+        <<interface>>
+    }
+    ScreenPresenter-->ScreenViewModel
+    ScreenView-->ScreenViewModel
+```
