@@ -349,4 +349,21 @@ classDiagram
     }
     ScreenPresenter-->ScreenViewModel
     ScreenView-->ScreenViewModel
+    ScreenPresenter-->ScreenView
+```
+
+```mermaid
+classDiagram
+    class PrintPresenter {
+
+    }
+    class PrintViewModel {
+        <<DataStructures>>
+    }
+    class PrintView {
+        <<interface>>
+    }
+    PrintPresenter-->PrintViewModel
+    PrintView-->PrintViewModel
+    PrintPresenter-->PrintView
 ```
