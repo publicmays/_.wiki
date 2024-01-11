@@ -372,4 +372,25 @@ classDiagram
 
 **Web View**
 
+```mermaid
+classDiagram
+    class ScreenView {
+        <<interface>>
+    }
+    class WebView {
+
+    }
+    ScreenView<|--WebView
+```
+
 **PDF View**
+```mermaid
+classDiagram
+    class PrintView {
+        <<interface>>
+    }
+    class PDFView {
+
+    }
+    PrintView<|--PDFView
+```
