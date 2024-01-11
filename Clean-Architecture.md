@@ -352,6 +352,8 @@ classDiagram
     ScreenPresenter-->ScreenView
 ```
 
+**PrintPresenter**
+
 ```mermaid
 classDiagram
     class PrintPresenter {
@@ -367,3 +369,7 @@ classDiagram
     PrintView-->PrintViewModel
     PrintPresenter-->PrintView
 ```
+
+**Web View**
+
+**PDF View**
