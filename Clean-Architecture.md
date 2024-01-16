@@ -420,3 +420,21 @@ classDiagram
     FinancialReportController --> FinancialReportRequester
     FinancialReportPresenter --> FinancialReportResponse
 ```
+
+```mermaid
+classDiagram
+    class FinancialDataGateway {
+        <<interface>>
+    }
+    class FinancialDatabase {
+
+    }
+    class FinancialEntities {
+    }
+    class FinancialDataMapper {
+
+    }
+    FinancialDataMapper --|> FinancialDataGateway
+    FinancialDataMapper --> FinancialDatabase
+    FinancialDataMapper --> FinancialEntities
+```
