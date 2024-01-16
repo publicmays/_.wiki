@@ -394,3 +394,29 @@ classDiagram
     }
     PrintView<|--PDFView
 ```
+
+**Relationships**
+
+```mermaid
+classDiagram
+    class FinancialReportController {
+
+    }
+    class FinancialReportPresenter {
+        <<interface>>
+    }
+    class FinancialReportRequest {
+        <<DataStructures>>
+    }
+    class FinancialReportRequester {
+        <<interface>>
+    }
+    class FinancialReportResponse {
+        <<DataStructures>>
+    }
+
+    FinancialReportController --> FinancialReportPresenter 
+    FinancialReportController --> FinancialReportRequest
+    FinancialReportController --> FinancialReportRequester
+    FinancialReportPresenter --> FinancialReportResponse
+```
