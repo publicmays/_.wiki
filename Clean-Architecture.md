@@ -461,3 +461,29 @@ classDiagram
 * In Figure 8.2, `FinancialDataMapper` knows about `FinancialDataGateway` through an _implements_ relationship, but `FinancialDataGateway` knows nothing about `FinancialDataMapper`.
 * all component relationships are unidirectional as shown in the component graph in Figure 8.3
 * These arrows point toward the component that we want to protect from the change.
+
+```mermaid
+classDiagram
+    class FinancialReportController {
+    }
+    class FinancialReportInteractor {
+    }
+    class FinancialDatabase {
+    }
+    class ScreenPresenter {
+    }
+    class PrintPresenter {
+    }
+    class WebView {
+    }
+    class PDFView {
+    }
+    FinancialReportController-->FinancialReportInteractor
+    FinancialDatabase-->FinancialReportInteractor
+    ScreenPresenter-->FinancialReportController
+    PrintPresenter-->FinancialReportController
+    WebView-->ScreenPresenter
+    PDFView-->ScreenPresenter
+```
+
+**Figure 8.3** The component relationships are unidirectional
