@@ -453,3 +453,11 @@ classDiagram
     FinancialReportPresenter --|> ScreenPresenter
     FinancialReportPresenter --|> PrintPresenter
 ```
+
+**Figure 8.2** Partitioning the process into classes and separating the classes into components
+
+* all dependencies are source code dependencies
+* arrow pointing from class A to class B means that the source code of class A mentions the name of class B, but class B mentions nothing about class A
+* In Figure 8.2, `FinancialDataMapper` knows about `FinancialDataGateway` through an _implements_ relationship, but `FinancialDataGateway` knows nothing about `FinancialDataMapper`.
+* all component relationships are unidirectional as shown in the component graph in Figure 8.3
+* These arrows point toward the component that we want to protect from the change.
