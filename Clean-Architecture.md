@@ -438,3 +438,18 @@ classDiagram
     FinancialDataMapper --> FinancialDatabase
     FinancialDataMapper --> FinancialEntities
 ```
+
+```mermaid
+classDiagram
+    class FinancialReportPresenter {
+        <<interface>>
+    }
+    class ScreenPresenter {
+
+    }
+    class PrintPresenter {
+
+    }
+    FinancialReportPresenter --|> ScreenPresenter
+    FinancialReportPresenter --|> PrintPresenter
+```
