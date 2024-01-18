@@ -487,3 +487,11 @@ classDiagram
 ```
 
 **Figure 8.3** The component relationships are unidirectional
+
+* If component A should be protected from changes in component B, then component B should depend on component A
+* We want to protect the _Controller_ from changes in the _Presenters_
+* Protect the _Presenters_ from changes in the _Views_
+* Protect the _Interactor_ from changes in--well, _anything_
+* The _Interactor_ is in the position that best conforms to the OCP. Changes to the _Database_, _Controller_, _Presenters_, or _Views_, will have no impact on the _Interactor_
+* Why should the _Interactor_ hold such a privileged position? Because it contains business rules. The _Interactor_ contains business rules. The _Interactor_ contains the highest-level policies of the application.
+* All the other components are dealing with peripheral concerns. The _interactor_ deals with the central concern.
