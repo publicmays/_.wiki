@@ -500,3 +500,6 @@ classDiagram
 * _Interactors_ are the highest level concept so they are the most protected
 * _Views_ are the lowest level concepts, so they are the least protected
 * _Presenters_ are higher level than _Views_, but lower level than the _Controller_ or the _Interactor_
+* This is how OCP works at architectural level
+* Architects separate functionality based on how, why, and when it changes, and then organize that separated functionality into a hierarchy of components
+* Higher-level components in that hierarchy are protected from the changes made to lower-level components
