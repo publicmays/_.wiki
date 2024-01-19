@@ -495,3 +495,8 @@ classDiagram
 * The _Interactor_ is in the position that best conforms to the OCP. Changes to the _Database_, _Controller_, _Presenters_, or _Views_, will have no impact on the _Interactor_
 * Why should the _Interactor_ hold such a privileged position? Because it contains business rules. The _Interactor_ contains business rules. The _Interactor_ contains the highest-level policies of the application.
 * All the other components are dealing with peripheral concerns. The _interactor_ deals with the central concern.
+* Even though the _Controller_ is peripheral to the _Interactor_, it is nevertheless central to the _Presenters_ and _Views_
+* And while the _presenters_ might be peripheral to the _Controller_, they are central to the _Views_
+* _Interactors_ are the highest level concept so they are the most protected
+* _Views_ are the lowest level concepts, so they are the least protected
+* _Presenters_ are higher level than _Views_, but lower level than the _Controller_ or the _Interactor_
