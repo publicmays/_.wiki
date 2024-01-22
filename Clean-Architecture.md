@@ -503,3 +503,9 @@ classDiagram
 * This is how OCP works at architectural level
 * Architects separate functionality based on how, why, and when it changes, and then organize that separated functionality into a hierarchy of components
 * Higher-level components in that hierarchy are protected from the changes made to lower-level components
+
+### Directional Control
+* Complexity in that diagram was to ensure dependencies between the components pointed in the correct direction
+* `FinancialDataGateway` interface between `FinancialReportGenerator` and the `FinancialDataMapper` exists to invert the dependnecy that would otherwise have pointed from the `Interactor` component to the `Database` component. The same is true of the `FinancialReportPresenter` interface, and the two `View` interfaces
+
+### Information Hiding
