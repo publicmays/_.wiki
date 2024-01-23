@@ -509,3 +509,13 @@ classDiagram
 * `FinancialDataGateway` interface between `FinancialReportGenerator` and the `FinancialDataMapper` exists to invert the dependnecy that would otherwise have pointed from the `Interactor` component to the `Database` component. The same is true of the `FinancialReportPresenter` interface, and the two `View` interfaces
 
 ### Information Hiding
+
+* The `FinancialReportRequester` interface serves a different purpose. It is there to protect the `FinancialReportController` from knowing too much about the internals of the `Interactor`. 
+* If that interface were not there, then the `Controller` would have transitive dependencies on the `FinancialEntities`.
+* Transitive dependencies are a violation of the general principle that software entities should not depend on things they don't directly use. 
+* P1: Protect the `Interactor` from changes to the `Controller`
+* P2: Protect the `Controller` from changes to the `Interactor` by hiding the internals of the `Interactor`
+
+### Conclusion
+* Goals: make system easy to extend without incurring a high impact of change.
+* Partition the system into components, and arrange those components into a dependency hierarchy that protects higher-level components from changes in lower-level components
