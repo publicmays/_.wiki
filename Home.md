@@ -17,3 +17,9 @@
 * [The Goal](The-Goal)
 * [Threat Modeling with the Microsoft Threat Modeling Tool](Threat-Modeling-with-the-Microsoft-Threat-Modeling-Tool)
 * [Writing Secure Code](Writing-Secure-Code)
+
+
+***
+
+Pending
+* [Epic Stack Docs Decisions](https://github.com/epicweb-dev/epic-stack/tree/main/docs)
