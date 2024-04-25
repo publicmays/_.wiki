@@ -74,6 +74,8 @@ _Harness the power of behavioral science to transform your working life_
 * Research has shown that having a sense of autonomy and personal competence is profoundly motivating
 * We perform better and feel better about ourselves
 * When we're in charge of what we're doing--goals we set for ourselves, the way we work, the purpose behind our effort
+* Our brains find it rewarding to learn new and interesting things-- even if it's just office gossip
+* Carnegie Mellon investigated the phenomenon of curiosity, has found that merely getting answers to questions visiblyactivates the reward system in people who are lying in a brain scanner
 
 ##### Things to know about the discover-defend axis 
 * You're constantly moving along a discover-defend axis in your daily life, as your brain scans for threats to defend against and rewards to seek out and discover
@@ -81,3 +83,5 @@ _Harness the power of behavioral science to transform your working life_
 * In discovery mode, you're motivating yourself with rewards: a social sense of belonging or recognition; a personal sense of autonomy, competence, or purpose; of informational rewards that come from learning or experiencing new things
 * To be at your most resourceful in handling workplace challenges, it helps to become adept at recognizing when you're sliding into defensive mode
 * Refocusing attention on potential rewards in the situation at hand can also help to reengage your deliberate system and shift you back into discovery mode
+
+#### Theme 3: The Mind-Body Loop
