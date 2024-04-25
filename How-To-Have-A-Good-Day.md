@@ -71,6 +71,13 @@ _Harness the power of behavioral science to transform your working life_
 * Discovery and defensive mode are at opposite ends of the spectrum labeled the "discover-defend axis"
 * When we feel rewarded rather than threatened--we handle workplace challenges better
 * Research shows significant correlations between people being in a positive mood and being able to solve tough analytical puzzles
+* Research has shown that having a sense of autonomy and personal competence is profoundly motivating
+* We perform better and feel better about ourselves
+* When we're in charge of what we're doing--goals we set for ourselves, the way we work, the purpose behind our effort
 
 ##### Things to know about the discover-defend axis 
-* 
+* You're constantly moving along a discover-defend axis in your daily life, as your brain scans for threats to defend against and rewards to seek out and discover
+* In defensive mode, you become less smart and flexible, as your brain devotes some of its scare mental energy to launching a fight-flight-freeze response to a potential "threat"--leaving less energy to power your brain's deliberate system. Defensive mode can even be triggered by small personal slights
+* In discovery mode, you're motivating yourself with rewards: a social sense of belonging or recognition; a personal sense of autonomy, competence, or purpose; of informational rewards that come from learning or experiencing new things
+* To be at your most resourceful in handling workplace challenges, it helps to become adept at recognizing when you're sliding into defensive mode
+* Refocusing attention on potential rewards in the situation at hand can also help to reengage your deliberate system and shift you back into discovery mode
