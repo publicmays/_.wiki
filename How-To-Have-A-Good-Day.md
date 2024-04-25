@@ -85,3 +85,9 @@ _Harness the power of behavioral science to transform your working life_
 * Refocusing attention on potential rewards in the situation at hand can also help to reengage your deliberate system and shift you back into discovery mode
 
 #### Theme 3: The Mind-Body Loop
+
+##### Sleep
+* We know that a week of sleeping 4-5 hours a night induces an impairment equivalent to a blood alcohol level of 0.1%
+* It impairs your cognitive abilities as much as being drunk does
+* We would never say, "This person is a great worker. He's drunk all the time!" 
+* Yet we continue to celebrate people who sacrifice sleep
