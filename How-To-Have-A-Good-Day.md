@@ -40,3 +40,28 @@ _Harness the power of behavioral science to transform your working life_
 * research has found that asking our deliberate system to remember a random 7-digit number makes it harder for it to muster the self-control necessary to resist a calorie-laden piece of cake
 * No wonder we find it harder to be creative toward the end of an interminable meeting; our deliberate system has spent all its energy on staying focused and polite for hours, leaving little in the tank for brilliant insight
 * Even in our briefest conversations, your brain has to process not only the meaning of the words spoken but also the subtle details of the other's person's demeanor: tone of voice, body language
+
+
+##### The Automatic System
+* How do we handle that nonstop bombardment
+* "reflexive system", "subconscious"
+* automatic processes remove to think consciously about everything we do
+* frees up our deliberate system to focus on what it's best at--things like handling unfamiliar situations, resisting temptation, thinking ahead
+* automatic system rapidly sifts through info & ideas, prioritizes what's relevant, filters out the rest
+* saves us mental energy
+* Exchange between the real world and your brain's impatient automatic system
+* "Real world": "It's all very complex...there's a lot I need to tell you about. There are gray areas ... everyone's different, and there's no one right way to think about this..."
+* "Automatic system": "Look, let's make some simple assumptions about what's important, and focus on that. Okay?"
+
+
+
+* You'll make the most of your brain's talents if you adjust for the limitation of each system. That means creating the conditions for your deliberate system to function at it's best, and and recognizing to slow down and come off autopilot
+
+#### Theme 2: The Discover-Defend Axis
+* Our brain is busy scanning for: "Is it a threat or a reward?"
+
+##### Defensive Mode: Protecting Ourselves Against Threats
+* powerful automatic system taking control
+* drives immediate actions
+* falling into defensive mode impacts the intellect
+* exposure to fairly mild negative stress can significantly reduce the amount of activity in the brain's prefrontal cortex, where most of the deliberate system's work get's done
