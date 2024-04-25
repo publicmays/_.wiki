@@ -37,3 +37,6 @@ _Harness the power of behavioral science to transform your working life_
 * It gets tired pretty easily too.
 * If we don't regularly rest and refuel our brain, the quality of our reasoning, self-control, and planning declines sharply
 * Overexertion in one part of the deliberate system can deplete our abilities in other areas
+* research has found that asking our deliberate system to remember a random 7-digit number makes it harder for it to muster the self-control necessary to resist a calorie-laden piece of cake
+* No wonder we find it harder to be creative toward the end of an interminable meeting; our deliberate system has spent all its energy on staying focused and polite for hours, leaving little in the tank for brilliant insight
+* Even in our briefest conversations, your brain has to process not only the meaning of the words spoken but also the subtle details of the other's person's demeanor: tone of voice, body language
