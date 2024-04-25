@@ -24,4 +24,16 @@ _Harness the power of behavioral science to transform your working life_
   * working out how to get there
 * putting on our best behavior
 * limited capacity, relies heavily on working memory
-* 
+* You're working memory is full of thoughts on this new idea
+* message pops up on screen in front of you, blinking light on your phone
+* suddenly your deliberate system can't think clearly about your new project idea because your ideas have been moved off the notepad to make space for the message and the light
+* the size of our working memory places a limit on the deliberate system's ability to excel at all 
+  * the reasoning
+  * self-control
+  * planning activities
+* While the deliberate system has access to maybe 3-4 pieces of info at once, research suggests that it's only able to actually _do_ one thing at a time
+* It can give a good impression of multitasking when we're on the phone at the same time as we're checking email
+* But our deliberate system isn't actually doing anything in parallel at all; it's switching from one task to another and back again
+* It gets tired pretty easily too.
+* If we don't regularly rest and refuel our brain, the quality of our reasoning, self-control, and planning declines sharply
+* Overexertion in one part of the deliberate system can deplete our abilities in other areas
