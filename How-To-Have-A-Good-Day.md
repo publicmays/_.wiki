@@ -53,7 +53,7 @@ _Harness the power of behavioral science to transform your working life_
 * "Real world": "It's all very complex...there's a lot I need to tell you about. There are gray areas ... everyone's different, and there's no one right way to think about this..."
 * "Automatic system": "Look, let's make some simple assumptions about what's important, and focus on that. Okay?"
 
-
+***
 
 * You'll make the most of your brain's talents if you adjust for the limitation of each system. That means creating the conditions for your deliberate system to function at it's best, and and recognizing to slow down and come off autopilot
 
@@ -65,3 +65,9 @@ _Harness the power of behavioral science to transform your working life_
 * drives immediate actions
 * falling into defensive mode impacts the intellect
 * exposure to fairly mild negative stress can significantly reduce the amount of activity in the brain's prefrontal cortex, where most of the deliberate system's work get's done
+
+##### Discovery Mode: Seeking Out Rewarding Experiences
+* While our defensive system looks out for threats to our safety and sanity, our reward system constantly scans the environment for potential treats
+* Discovery and defensive mode are at opposite ends of the spectrum labeled the "discover-defend axis"
+* When we feel rewarded rather than threatened--we handle workplace challenges better
+* Research shows significant correlations between people being in a positive mood and being able to solve tough analytical puzzles
