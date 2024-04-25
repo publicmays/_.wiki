@@ -71,3 +71,6 @@ _Harness the power of behavioral science to transform your working life_
 * Discovery and defensive mode are at opposite ends of the spectrum labeled the "discover-defend axis"
 * When we feel rewarded rather than threatened--we handle workplace challenges better
 * Research shows significant correlations between people being in a positive mood and being able to solve tough analytical puzzles
+
+##### Things to know about the discover-defend axis 
+* 
