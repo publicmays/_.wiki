@@ -1,3 +1,4 @@
+* [Build .NET applications with C#](https://learn.microsoft.com/en-us/training/paths/build-dotnet-applications-csharp/)
 * [Chemicals](Chemicals)
 * [Clean Architecture](Clean-Architecture)
 * [How To Have A Good Day](How-To-Have-A-Good-Day)
