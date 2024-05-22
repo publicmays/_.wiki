@@ -1,6 +1,7 @@
 * [Build .NET applications with C#](https://learn.microsoft.com/en-us/training/paths/build-dotnet-applications-csharp/)
 * [Chemicals](Chemicals)
 * [Clean Architecture](Clean-Architecture)
+* [Epic Stack Docs Decisions](https://github.com/epicweb-dev/epic-stack/tree/main/docs)
 * [How To Have A Good Day](How-To-Have-A-Good-Day)
 * [Introduction to Async and Parallel Programming in .NET 4](Introduction-to-Async-and-Parallel-Programming-in-.NET-4)
 * [Metrics](Metrics)
@@ -24,4 +25,3 @@
 ***
 
 Pending
-* [Epic Stack Docs Decisions](https://github.com/epicweb-dev/epic-stack/tree/main/docs)
