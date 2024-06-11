@@ -29,3 +29,4 @@ Pending
 * Part 1 - [Microsoft Azure AI Fundamentals: AI Overview](https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/)
 * Part 2 - [Create custom copilots with Azure AI Studio](https://learn.microsoft.com/en-us/training/paths/create-custom-copilots-ai-studio/)
 * Part 3 - [Get started with Azure AI Services](https://learn.microsoft.com/en-us/training/paths/get-started-azure-ai/)
+* KQL - [MS Documentation](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/)
