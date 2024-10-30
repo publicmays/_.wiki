@@ -1,6 +1,7 @@
 * [Build .NET applications with C#](https://learn.microsoft.com/en-us/training/paths/build-dotnet-applications-csharp/)
 * [Chemicals](Chemicals)
 * [Clean Architecture](Clean-Architecture)
+* [Create custom copilots with Azure AI Studio](https://learn.microsoft.com/en-us/training/paths/create-custom-copilots-ai-studio/)
 * [Epic Stack Docs Decisions](https://github.com/epicweb-dev/epic-stack/tree/main/docs)
 * [How To Have A Good Day](How-To-Have-A-Good-Day)
 * [Introduction to Async and Parallel Programming in .NET 4](Introduction-to-Async-and-Parallel-Programming-in-.NET-4)
@@ -24,8 +25,5 @@
 
 
 ***
-
-
-* Part 2 - [Create custom copilots with Azure AI Studio](https://learn.microsoft.com/en-us/training/paths/create-custom-copilots-ai-studio/)
 * Part 3 - [Get started with Azure AI Services](https://learn.microsoft.com/en-us/training/paths/get-started-azure-ai/)
 * KQL - [MS Documentation](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/)
