@@ -27,3 +27,4 @@
 ***
 * Part 3 - [Get started with Azure AI Services](https://learn.microsoft.com/en-us/training/paths/get-started-azure-ai/)
 * KQL - [MS Documentation](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/)
+* Part 4 [Create an agent with Microsoft Copilot Studio and Dataverse for Teams](https://learn.microsoft.com/en-us/training/modules/create-chatbot-power-virtual-agents-dataverse-teams/)
