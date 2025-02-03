@@ -3,6 +3,7 @@
 * [Clean Architecture](Clean-Architecture)
 * [Create custom copilots with Azure AI Studio](https://learn.microsoft.com/en-us/training/paths/create-custom-copilots-ai-studio/)
 * [Epic Stack Docs Decisions](https://github.com/epicweb-dev/epic-stack/tree/main/docs)
+* [Get started with Azure AI Services](https://learn.microsoft.com/en-us/training/paths/get-started-azure-ai/)
 * [How To Have A Good Day](How-To-Have-A-Good-Day)
 * [Introduction to Async and Parallel Programming in .NET 4](Introduction-to-Async-and-Parallel-Programming-in-.NET-4)
 * [Metrics](Metrics)
@@ -25,6 +26,5 @@
 
 
 ***
-* Part 3 - [Get started with Azure AI Services](https://learn.microsoft.com/en-us/training/paths/get-started-azure-ai/)
 * KQL - [MS Documentation](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/)
 * Part 4 - [Create an agent with Microsoft Copilot Studio and Dataverse for Teams](https://learn.microsoft.com/en-us/training/modules/create-chatbot-power-virtual-agents-dataverse-teams/)
