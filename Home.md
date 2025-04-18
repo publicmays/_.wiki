@@ -6,6 +6,7 @@
 * [Get started with Azure AI Services](https://learn.microsoft.com/en-us/training/paths/get-started-azure-ai/)
 * [How To Have A Good Day](How-To-Have-A-Good-Day)
 * [Introduction to Async and Parallel Programming in .NET 4](Introduction-to-Async-and-Parallel-Programming-in-.NET-4)
+* [KQL MS Documentation](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/)
 * [Metrics](Metrics)
 * [Microsoft Azure AI Fundamentals: AI Overview](https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/)
 * [Microsoft Azure Authentication Scenarios for Developers](Microsoft-Azure-Authentication-Scenarios-for-Developers)
@@ -26,5 +27,6 @@
 
 
 ***
-* KQL - [MS Documentation](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/)
-* Part 4 - [Create an agent with Microsoft Copilot Studio and Dataverse for Teams](https://learn.microsoft.com/en-us/training/modules/create-chatbot-power-virtual-agents-dataverse-teams/)
+* [React 18 Path - What is React](https://app.pluralsight.com/library/courses/react-what-is/table-of-contents)
+* [React 18 Path](https://www.pluralsight.com/paths/react-18)
+* [Create an agent with Microsoft Copilot Studio and Dataverse for Teams](https://learn.microsoft.com/en-us/training/modules/create-chatbot-power-virtual-agents-dataverse-teams/)
